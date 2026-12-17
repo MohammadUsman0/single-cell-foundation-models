@@ -288,6 +288,25 @@ AB  - AmbiModBench: specificity-aware perturbation benchmark that separates targ
 ID  - ambimodbench
 ER  - 
 
+TY  - UNPB
+TI  - Annotation accuracy and differentiation order dissociate in fine-tuned single-cell foundation models
+AU  - Xu, Kunhui
+AU  - Wang, Chenchen
+AU  - Li, Fenfen
+AU  - Chen, Xiaoyu
+AU  - Wang, Xinyu
+AU  - Zhang, Yi
+AU  - Pu, Tiancheng
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.12.07.772107
+UR  - https://doi.org/10.64898/2026.12.07.772107
+KW  - foundation-model
+KW  - perturbation
+AB  - Measures annotation accuracy and preservation of differentiation order on the same corneal epithelium cells before and after fine-tuning three foundation models.
+ID  - annotation-vs-differentiation-order-scfm
+ER  - 
+
 TY  - GEN
 TI  - Arc Virtual Cell Atlas: Large-scale perturbation atlas and codebase from Arc Institute
 KW  - perturbation
@@ -822,6 +841,19 @@ ID  - biomod
 ER  - 
 
 TY  - UNPB
+TI  - How Far Can Linear Go? BiPert, a Unified Framework for Single-Cell Perturbation Modelling
+AU  - Sharma, Abhishek
+AU  - Zelezniak, Aleksej
+PY  - 2026
+T2  - arXiv
+UR  - https://arxiv.org/abs/2611.31227
+KW  - perturbation
+KW  - scrna-seq
+AB  - Linear model splitting responses into shared and perturbation-specific parts, used both forward (predict responses in unseen cell lines, few-shot variant) and inverse (identify the perturbed gene).
+ID  - bipert
+ER  - 
+
+TY  - UNPB
 TI  - Coding agents author interpretable single-cell embedding models from the literature
 AU  - Brunn, Niklas
 AU  - Krißmer, Sonia Maria
@@ -1014,6 +1046,26 @@ KW  - proteomics
 KW  - scrna-seq
 AB  - Learns joint RNA–protein representations; used for protein imputation, cell-type annotation and batch harmonization.
 ID  - captain
+ER  - 
+
+TY  - UNPB
+TI  - Single-cell perturbation and outcome prediction in CAR-T therapy with CAR-CellGemma
+AU  - Ling, Rongsong
+AU  - Zhang, Caihua
+AU  - Zhou, Guanghua
+AU  - Xiong, Gan
+AU  - Li, Kang
+AU  - Chen, Demeng
+AU  - Cheng, Maosheng
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.12.09.772501
+UR  - https://doi.org/10.64898/2026.12.09.772501
+KW  - perturbation
+KW  - llm
+KW  - scrna-seq
+AB  - CellGemma backbone adapted with LoRA and FiLM on 49 CAR-T cohorts (5.5M cells) to predict transcriptome-wide perturbation residuals linked to clinical outcome.
+ID  - car-cellgemma
 ER  - 
 
 TY  - JOUR
@@ -1251,6 +1303,21 @@ KW  - proteomics
 ID  - cell-shapes
 ER  - 
 
+TY  - UNPB
+TI  - What is a cell state? A Schrödinger-inspired cell state language for foundation models of life
+AU  - Liu, Liang
+AU  - Yan, Jie
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.12.02.770721
+UR  - https://doi.org/10.64898/2026.12.02.770721
+KW  - virtual-cell
+KW  - perturbation
+KW  - foundation-model
+AB  - Proposes describing cells by sparse regulatory-program activities (a cell state language) and tests three of its eight predictions on K562 Perturb-seq data.
+ID  - cell-state-language
+ER  - 
+
 TY  - CPAPER
 TI  - Cell2Sentence: Teaching Large Language Models the Language of Biology
 PY  - 2024
@@ -1460,6 +1527,59 @@ KW  - perturbation
 KW  - virtual-cell
 KW  - agent
 ID  - cellforge
+ER  - 
+
+TY  - UNPB
+TI  - Predicting Transcriptional Responses to Diverse Perturbations with CellGemma
+AU  - Wang, Eric
+AU  - Mahmoudieh, Parsa
+AU  - Zhou, Wei
+AU  - Zhu, Daniel
+AU  - Alber, Samuel
+AU  - Galkin, Michael
+AU  - Fesser, Lukas
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.12.02.770332
+UR  - https://doi.org/10.64898/2026.12.02.770332
+KW  - perturbation
+KW  - llm
+KW  - virtual-cell
+KW  - foundation-model
+KW  - scrna-seq
+AB  - Gemma-based autoregressive model pretrained on ~564M cells (500B tokens) that predicts each perturbation's deviation from the average response, fine-tuned across drug, genetic, cytokine and clinical perturbations.
+ID  - cellgemma
+ER  - 
+
+TY  - UNPB
+TI  - Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models
+AU  - Rocha-Gomes, João
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.12.06.771718
+UR  - https://doi.org/10.64898/2026.12.06.771718
+KW  - foundation-model
+KW  - perturbation
+KW  - virtual-cell
+AB  - Audit of CellGemma's published results, checkpoints, knowledge graph and clinical applications for benchmark shortcuts, literature bias and clinical confounding.
+ID  - cellgemma-forensic-audit
+ER  - 
+
+TY  - UNPB
+TI  - Mechanistic out-of-distribution audit of static-prior anchoring and post-hoc calibration in CellGemma
+AU  - Pham, The Lam
+AU  - Nguyen, Dinh Ky
+AU  - Dinh, Phuc Duy Dang
+AU  - Dang, Linh Chi Nguyen
+AU  - Pham, Cam Phuong
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.12.06.771668
+UR  - https://doi.org/10.64898/2026.12.06.771668
+KW  - foundation-model
+KW  - perturbation
+AB  - Pre-registered out-of-distribution audit of CellGemma and its expression decoders across five human cohorts, with post-hoc calibration.
+ID  - cellgemma-ood-audit
 ER  - 
 
 TY  - UNPB
@@ -1802,6 +1922,24 @@ KW  - imaging
 ID  - celtic
 ER  - 
 
+TY  - UNPB
+TI  - CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics
+AU  - Lee, Sanghyun
+AU  - Han, Seungho
+AU  - Kim, Kwangsoo
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.12.10.773108
+UR  - https://doi.org/10.64898/2026.12.10.773108
+KW  - proteomics
+KW  - spatial
+KW  - imaging
+KW  - graph
+KW  - foundation-model
+AB  - Self-supervised graph transformer with cells as tokens, pretrained on ~204M cells from 18 fluorescence sources with masked-marker reconstruction and a DINO objective.
+ID  - centigraph
+ER  - 
+
 TY  - JOUR
 TI  - CFM-GP: unified conditional flow matching to learn gene perturbation across cell types
 AU  - Abir, Abrar Rahman
@@ -2092,6 +2230,24 @@ T2  - bioRxiv
 DO  - 10.1101/2024.05.21.589311
 UR  - https://doi.org/10.1101/2024.05.21.589311
 ID  - cm4ai
+ER  - 
+
+TY  - UNPB
+TI  - Multi-omics causal deep learning reveals regulatory structure while interventions refine perturbation predictions
+AU  - Goudarzi, Shervin
+AU  - Nandi, Vikram
+AU  - Liu, Nuo
+AU  - Goodarzi, Hani
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.11.22.768440
+UR  - https://doi.org/10.64898/2026.11.22.768440
+KW  - gene-regulation
+KW  - multi-omics
+KW  - proteomics
+KW  - perturbation
+AB  - Cross-modal causal VAE trained on ~0.8M CITE-seq cells that learns a gene-protein network in latent space and translates knockout RNA responses into protein responses.
+ID  - cmc-vae
 ER  - 
 
 TY  - JOUR
@@ -2438,6 +2594,23 @@ AB  - Benchmarking libraries directly comparing CRISPR knockout and interference
 ID  - crisprko-vs-crispri-perturb-seq
 ER  - 
 
+TY  - UNPB
+TI  - Cross-species single-cell foundation models identify ribosomal signatures of aging conserved between invertebrates and mammals
+AU  - Amin, Mohammad Aman Ullah Al
+AU  - Le, Khoi
+AU  - Qin, Hong
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.07.24.740647
+UR  - https://doi.org/10.64898/2026.07.24.740647
+KW  - interpretability
+KW  - foundation-model
+KW  - scrna-seq
+KW  - cross-species
+AB  - Fine-tunes scGPT and Geneformer as cell-level age classifiers across fly, worm, mouse and human, then attributes predictions to genes with SHAP.
+ID  - cross-species-aging-scfm
+ER  - 
+
 TY  - CPAPER
 TI  - CSTATE: Predicting cellular responses to perturbations
 AU  - Shankar, Shiv
@@ -2467,6 +2640,21 @@ KW  - generative
 KW  - scrna-seq
 AB  - Builds pseudo-pairs from unpaired data by cyclic generation and shares one model across cell lines, helping rare ones.
 ID  - cycseq
+ER  - 
+
+TY  - UNPB
+TI  - Task-aligned foundation model representations enable single-cell cytokine response inference
+AU  - Jeong, Yujin L.
+AU  - Kim, Jong Kyoung
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.11.26.769597
+UR  - https://doi.org/10.64898/2026.11.26.769597
+KW  - perturbation
+KW  - scrna-seq
+KW  - foundation-model
+AB  - Classifier on frozen foundation-model embeddings (State SE, scFoundation) that scores cells' responses to 90 cytokines relative to donor-matched control baselines.
+ID  - cytap
 ER  - 
 
 TY  - UNPB
@@ -2628,6 +2816,25 @@ DO  - 10.1038/s41587-026-03307-w
 UR  - https://doi.org/10.1038/s41587-026-03307-w
 KW  - perturbation
 ID  - deep-learning-based-genetic-perturbation-models
+ER  - 
+
+TY  - UNPB
+TI  - Reconstructing 3D Spatial Omics at Single-Cell Resolution
+AU  - Yang, Yuhang
+AU  - Luo, Yiming
+AU  - Zhang, Kai
+AU  - Bu, Yonggan
+AU  - Peng, Haoxin
+AU  - Yan, Rui
+AU  - Liu, Qi
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.04.28.721395
+UR  - https://doi.org/10.64898/2026.04.28.721395
+KW  - spatial
+KW  - generative
+AB  - Optimal-transport flow matching across tissue depth that reconstructs continuous 3D single-cell spatial omics between measured sections.
+ID  - deepspatial
 ER  - 
 
 TY  - UNPB
@@ -3298,6 +3505,22 @@ AB  - Tests scGPT, SCMAMBA-2 and Geneformer against a Seurat baseline for cell-t
 ID  - fundamental-limitations-fms-scrna
 ER  - 
 
+TY  - UNPB
+TI  - FusePert predicts transcriptional responses by integrating gene descriptions, prior knowledge graphs and expression profiles
+AU  - Dong, Kangning
+AU  - Zhang, Shihua
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.12.13.773655
+UR  - https://doi.org/10.64898/2026.12.13.773655
+KW  - perturbation
+KW  - scrna-seq
+KW  - graph
+KW  - text
+AB  - Treats each gene as both perturbation target and readout, combining expression, language-model embeddings of gene descriptions and several prior graphs in a multi-graph transformer.
+ID  - fusepert
+ER  - 
+
 TY  - CPAPER
 TI  - Gardener: An Agentic AI System for Single-Cell RNA Sequence Analysis
 AU  - Liu, Junhan
@@ -3610,6 +3833,22 @@ AB  - Genomic language model fine-tuned to predict transcription factor-target i
 ID  - glm-prior
 ER  - 
 
+TY  - UNPB
+TI  - GNEval: A Context-Specific Benchmark for Gene Network Inference with Single-Cell Foundation Models
+AU  - Hu, Tianxing
+AU  - Wu, Weiwei
+AU  - Qin, Zhaohui S.
+AU  - Su, Chang
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.11.25.769274
+UR  - https://doi.org/10.64898/2026.11.25.769274
+KW  - foundation-model
+KW  - gene-regulation
+AB  - Benchmarks 21 gene representations and association scores from 11 pretrained models for gene-network inference against functional and Perturb-seq evidence.
+ID  - gneval
+ER  - 
+
 TY  - JOUR
 TI  - GPerturb: Gaussian process modelling of single-cell perturbation data
 PY  - 2025
@@ -3781,8 +4020,8 @@ KW  - foundation-model
 ID  - harnessing-the-deep-learning-power-of
 ER  - 
 
-TY  - UNPB
-TI  - HEIMDALL: Disentangling tokenizer design for robust transfer in single-cell foundation models
+TY  - JOUR
+TI  - Heimdall: Disentangling tokenizer design in single-cell foundation models
 AU  - Haber, Ellie
 AU  - Alam, Shahul
 AU  - Ho, Nicholas
@@ -3790,10 +4029,10 @@ AU  - Liu, Renming
 AU  - Trop, Evan
 AU  - Liang, Shaoheng
 AU  - Yang, Muyu
-PY  - 2025
-T2  - bioRxiv
-DO  - 10.1101/2025.11.09.687403
-UR  - https://www.biorxiv.org/content/10.1101/2025.11.09.687403v2
+PY  - 2026
+T2  - Cell Genomics
+DO  - 10.1016/j.xgen.2026.101458
+UR  - https://doi.org/10.1016/j.xgen.2026.101458
 KW  - scrna-seq
 KW  - foundation-model
 AB  - Modular tokenization framework for scFMs.
@@ -3870,6 +4109,25 @@ KW  - multi-omics
 KW  - cross-species
 AB  - Foundation model trained on large-scale Hi-C data that links 3D chromatin structure to regulatory function across species.
 ID  - hicfoundation
+ER  - 
+
+TY  - UNPB
+TI  - A genome-scale siRNA perturbation atlas mapped by HiMAP-seq
+AU  - Wang, Yumei
+AU  - Zhang, Xianwen
+AU  - Luo, Yunfan
+AU  - Shao, Wei
+AU  - Luo, Yan
+AU  - Li, Shengrong
+AU  - Qin, Pan
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.12.07.771289
+UR  - https://doi.org/10.64898/2026.12.07.771289
+KW  - perturbation
+KW  - gene-regulation
+AB  - HiMAP-seq Genetic Perturbation Atlas: arrayed siRNA knockdowns of 9,286 genes profiled by targeted bulk transcriptomics (29,449 transcriptomes).
+ID  - higpa-himap-seq-atlas
 ER  - 
 
 TY  - UNPB
@@ -4121,6 +4379,21 @@ AB  - Compares biological knowledge-graph priors with single-cell foundation mod
 ID  - kg-priors-vs-scfms-perturb-seq
 ER  - 
 
+TY  - UNPB
+TI  - KiPERT predicts responses to single- and double-gene perturbations and transfers perturbation effects across cell lines
+AU  - Liang, Qiantong
+AU  - Wang, Yi
+AU  - Lyu, Qing Rex
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.11.19.767987
+UR  - https://doi.org/10.64898/2026.11.19.767987
+KW  - perturbation
+KW  - scrna-seq
+AB  - Kernel regression over biological similarity kernels for unseen single and double knockouts; optimal transport between control cells moves effects to a new cell line.
+ID  - kipert
+ER  - 
+
 TY  - JOUR
 TI  - L1000/CMap: A Next Generation Connectivity Map: L1000 Platform and the First 1,000,000 Profiles
 AU  - Subramanian, Aravind
@@ -4157,6 +4430,24 @@ KW  - generative
 KW  - virtual-cell
 AB  - Generative inverse design of growth-factor combinations and doses that steer human hematopoietic stem cells toward target states.
 ID  - labcompass
+ER  - 
+
+TY  - UNPB
+TI  - Laminar: Querying Biology at Any Scale with Tissue Embedding Fields
+AU  - Heidari, Elyas
+AU  - Tinati, Mohammad
+AU  - Jin, Darui
+AU  - Balazadeh-Meresht, Vahid
+AU  - Calafato, Domenico
+AU  - Stegle, Oliver
+AU  - Gerstung, Moritz
+PY  - 2026
+T2  - arXiv
+UR  - https://arxiv.org/abs/2612.12003
+KW  - spatial
+KW  - foundation-model
+AB  - Computes a tissue embedding field, one context vector per transcript, so any region is embedded by summing its transcripts' vectors and the spatial unit is chosen at query time.
+ID  - laminar
 ER  - 
 
 TY  - UNPB
@@ -4293,6 +4584,20 @@ ID  - learnability-single-cell-llms
 ER  - 
 
 TY  - UNPB
+TI  - LeCellModel: Interpretable Density Estimation over the Gene Expression Manifold
+AU  - Karin, Gil
+AU  - Bakulin, Artemii
+AU  - Yosef, Nir
+PY  - 2026
+T2  - arXiv
+UR  - https://arxiv.org/abs/2611.30955
+KW  - scrna-seq
+KW  - generative
+AB  - JEPA-style encoder with an isotropic Gaussian latent whose Jacobian log-volume scores how typical a cell state is, for density estimation and rare-state detection.
+ID  - lecellmodel
+ER  - 
+
+TY  - UNPB
 TI  - Lemur: A Single-Cell Foundation Model with Fine-Tuning-Free Hierarchical Cell-Type Generation for Drosophila melanogaster
 AU  - Botas, Jorge
 AU  - Jia, Johnathan
@@ -4379,6 +4684,25 @@ KW  - agent
 KW  - scrna-seq
 AB  - LLM4Cell: survey and taxonomy of 58 language-model and agentic systems for single-cell biology, mapped to tasks, datasets and ten evaluation dimensions.
 ID  - llm4cell
+ER  - 
+
+TY  - UNPB
+TI  - General-purpose LLMs outperform single-cell language models at cell type annotation when expected types are known
+AU  - Brunn, Niklas
+AU  - Fritz, Adrian
+AU  - Menger, Jonatan
+AU  - Kumar, Anup
+AU  - Krißmer, Sonia Maria
+AU  - Videm, Pavankumar
+AU  - Köksal, Ryan
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.11.27.769702
+UR  - https://doi.org/10.64898/2026.11.27.769702
+KW  - foundation-model
+KW  - llm
+AB  - Compares general-purpose LLMs, single-cell language models and marker/reference baselines for zero-shot annotation, scored against the Cell Ontology, with and without a list of expected types.
+ID  - llms-vs-sclms-cell-type-annotation
 ER  - 
 
 TY  - UNPB
@@ -4514,6 +4838,26 @@ KW  - foundation-model
 KW  - virtual-cell
 AB  - Temporal model that generates cell states across long aging trajectories and nominated age-modulating targets that were verified in vivo.
 ID  - maxtoki
+ER  - 
+
+TY  - UNPB
+TI  - Measured responses outperform an in-context single-cell foundation model in primary human cells
+AU  - Zhang, Zhen
+AU  - Chen, Ning
+AU  - Deng, Sisi
+AU  - Xu, Chunqi
+AU  - Wu, Xi
+AU  - Qin, Meirong
+AU  - Wang, Ping
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.12.04.771302
+UR  - https://doi.org/10.64898/2026.12.04.771302
+KW  - foundation-model
+KW  - perturbation
+KW  - virtual-cell
+AB  - Leakage-controlled, laboratory-grouped benchmark of mesenchymal stromal cell cytokine responses for virtual-cell models in primary human cells.
+ID  - measured-responses-vs-stack-msc
 ER  - 
 
 TY  - UNPB
@@ -5286,8 +5630,8 @@ AB  - Characterization of patient-level disease states
 ID  - pascient
 ER  - 
 
-TY  - UNPB
-TI  - PAST: A multimodal single-cell foundation model for histopathology and spatial transcriptomics in cancer
+TY  - JOUR
+TI  - Single-cell morpho-molecular foundation modeling from histopathology with PAST
 AU  - Yang, Changchun
 AU  - Li, Haoyang
 AU  - Wu, Yushuai
@@ -5295,9 +5639,10 @@ AU  - Zhang, Yilan
 AU  - Jiao, Yifeng
 AU  - Zhang, Yu
 AU  - Huang, Rihan
-PY  - 2025
-T2  - arXiv
-UR  - https://arxiv.org/abs/2507.06418
+PY  - 2026
+T2  - Cell Systems
+DO  - 10.1016/j.cels.2026.101786
+UR  - https://doi.org/10.1016/j.cels.2026.101786
 KW  - histology
 KW  - spatial
 KW  - foundation-model
@@ -5431,6 +5776,26 @@ KW  - perturbation
 KW  - multi-omics
 AB  - Predicts zero-shot functional perturbations and cell fate dynamics
 ID  - pertformer
+ER  - 
+
+TY  - JOUR
+TI  - Learning Perturbation Effects Through Contrastive Alignment of Multimodal Biological Embeddings
+AU  - Long, Wenxin
+AU  - Liu, Tianyu
+AU  - Szałata, Artur
+AU  - Theis, Fabian J
+AU  - Xue, Lingzhou
+AU  - Zhao, Hongyu
+PY  - 2026
+T2  - Bioinformatics
+DO  - 10.1093/bioinformatics/btag915
+UR  - https://doi.org/10.1093/bioinformatics/btag915
+KW  - perturbation
+KW  - scrna-seq
+KW  - text
+KW  - imaging
+AB  - CLIP-style alignment of transcriptomic perturbation signatures with text embeddings of gene and compound descriptions and with Cell Painting image embeddings.
+ID  - pertomni
 ER  - 
 
 TY  - JOUR
@@ -5666,6 +6031,26 @@ KW  - generative
 KW  - scrna-seq
 AB  - Predicts cell-state distributions for unseen chemical and genetic perturbations, including the effects of point mutations.
 ID  - perturbnet
+ER  - 
+
+TY  - UNPB
+TI  - PerturbNMF: Scalable inference, analysis, and annotation of gene programs from Perturb-seq experiments
+AU  - Mo, Yanyan Alexandra
+AU  - Pushkarev, Olga
+AU  - Fan, Xiaochen
+AU  - Nguyen, Tri C.
+AU  - Gupta, Revant
+AU  - Zeng, Tony
+AU  - Guckelberger, Philine
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.12.09.772704
+UR  - https://doi.org/10.64898/2026.12.09.772704
+KW  - perturbation
+KW  - scrna-seq
+KW  - gene-regulation
+AB  - GPU consensus-NMF workflow to infer, evaluate and annotate gene programs and their regulators from Perturb-seq data.
+ID  - perturbnmf
 ER  - 
 
 TY  - UNPB
@@ -6262,6 +6647,24 @@ KW  - gene-regulation
 ID  - regvelo
 ER  - 
 
+TY  - UNPB
+TI  - Transferring Dense Response Contrasts to Distinguish Unseen Perturbations
+AU  - Zheng, Haoran
+AU  - Yin, Sheng
+AU  - Bie, Yunlong
+AU  - Li, Qiuyi
+AU  - He, Yuan
+AU  - Zhang, Yong
+AU  - Gao, Yan
+PY  - 2026
+T2  - arXiv
+UR  - https://arxiv.org/abs/2611.37414
+KW  - perturbation
+KW  - scrna-seq
+AB  - Lightweight non-LLM predictor of differential expression and direction of change: anchors on each gene's typical training response and transfers dense response contrasts over a knowledge kernel.
+ID  - relay
+ER  - 
+
 TY  - JOUR
 TI  - Residual-stream geometry of single-cell foundation models carries incremental gene-regulatory signal across tissues
 AU  - Kendiukhov, Ihor
@@ -6317,6 +6720,21 @@ KW  - perturbation
 KW  - scrna-seq
 AB  - Learns perturbation 'fingerprints' from single-cell dictionaries and maps responses in new experiments back to the perturbations that likely caused them.
 ID  - rna-fingerprinting
+ER  - 
+
+TY  - JOUR
+TI  - Mechanism-grounded RNA velocity: from kinetic models to deep learning and foundation models
+AU  - Li, Yawei
+AU  - Wu, Xin
+AU  - Luo, Yuan
+PY  - 2026
+T2  - Nature Methods
+DO  - 10.1038/s41592-026-03387-1
+UR  - https://doi.org/10.1038/s41592-026-03387-1
+KW  - scrna-seq
+KW  - foundation-model
+AB  - Review of RNA velocity from kinetic models through deep learning to foundation models, grounded in transcriptional mechanism.
+ID  - rna-velocity-mechanism-review
 ER  - 
 
 TY  - GEN
@@ -6620,6 +7038,25 @@ KW  - perturbation
 KW  - drug-response
 AB  - Lightweight multitask baseline for predicting expression responses to perturbations, with a software API.
 ID  - scape
+ER  - 
+
+TY  - UNPB
+TI  - Sampling-Calibrated Adjustment of Perturbation Effects harmonizes Perturb-Seq datasets and improves Virtual Cell models
+AU  - Csendes, Gerold
+AU  - Czakó, Bence
+AU  - Gyüre, Zsolt
+AU  - Mérő, László
+AU  - Sanz, Gema
+AU  - Sztilkovics, Milán
+AU  - Szalay, Kristóf Z.
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.11.30.769898
+UR  - https://doi.org/10.64898/2026.11.30.769898
+KW  - perturbation
+KW  - virtual-cell
+AB  - SCAPE corrects the inflation of perturbation effect sizes caused by low cell counts per perturbation, harmonising seven CRISPRi Perturb-seq datasets for virtual-cell training.
+ID  - scape-perturb-seq-harmonization
 ER  - 
 
 TY  - JOUR
@@ -7069,6 +7506,22 @@ KW  - foundation-model
 KW  - scrna-seq
 AB  - Benchmarks zero-shot foundation-model embeddings for reconstructing trajectories from time-resolved single-cell data.
 ID  - scfm-embeddings-cellular-dynamics
+ER  - 
+
+TY  - UNPB
+TI  - Do single-cell foundation models need 512 dimensions for one number?
+AU  - Zhang, Lecheng
+AU  - Yang, Yuhao
+AU  - Li, Stan Z.
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.11.24.768376
+UR  - https://doi.org/10.64898/2026.11.24.768376
+KW  - interpretability
+KW  - foundation-model
+KW  - scrna-seq
+AB  - Asks how many dimensions expression values need in single-cell transformers and what the network computes from them, in a controlled model and in scGPT.
+ID  - scfm-value-embedding-dimensions
 ER  - 
 
 TY  - UNPB
@@ -8391,6 +8844,28 @@ ID  - sparse-autoencoders-reveal-organized-biological-knowledge
 ER  - 
 
 TY  - JOUR
+TI  - SparseKG-Flow: A Virtual Cell Generative Architecture Unifying Structural Causal Models and Knowledge Graph Priors for Single-Cell Drug Perturbation Prediction
+AU  - Peng, Chongxiao
+AU  - Gao, Menglong
+AU  - Li, Xinkang
+AU  - Zhang, Ke
+AU  - Duan, Hongliang
+AU  - Tong, Henry H. Y.
+AU  - Mu, Yuguang
+PY  - 2026
+T2  - Advanced Science
+DO  - 10.1002/advs.78922
+UR  - https://doi.org/10.1002/advs.78922
+KW  - perturbation
+KW  - drug-response
+KW  - virtual-cell
+KW  - graph
+KW  - generative
+AB  - Generative drug-response model: sparse gated drug encoder, a drug-target-pathway graph adapter and a residual flow decoder, evaluated on unseen drugs and cell lines in Tahoe-100M.
+ID  - sparsekg-flow
+ER  - 
+
+TY  - JOUR
 TI  - Spatial perturb-seq: single-cell functional genomics within intact tissue architecture
 PY  - 2026
 T2  - Nature Communications
@@ -8913,6 +9388,25 @@ AB  - SubcellPert: benchmark for perturbation prediction at single-RNA-molecule 
 ID  - subcellpert
 ER  - 
 
+TY  - UNPB
+TI  - Sudoku: Understanding Spatial Organization of Tissue by Learning to Generate
+AU  - Chen, Mo
+AU  - Pang, Junjie
+AU  - Lin, Adi
+AU  - Luo, Erpai
+AU  - Li, Zhen
+AU  - Li, Yuxiang
+AU  - Qin, Tao
+PY  - 2026
+T2  - arXiv
+UR  - https://arxiv.org/abs/2611.37044
+KW  - spatial
+KW  - foundation-model
+KW  - generative
+AB  - Spatial foundation model trained by discrete denoising of hierarchical cell-state tokens given their neighbours, across the full masking range, so one model both embeds and generates tissue.
+ID  - sudoku
+ER  - 
+
 TY  - JOUR
 TI  - Joint single-cell capture of Cas9 edits and transcriptomes reveals on- and off-target effects on gene expression
 AU  - Lorenzini, Michael H.
@@ -9431,6 +9925,25 @@ ID  - transigen
 ER  - 
 
 TY  - UNPB
+TI  - Towards automated development of computational biology methods
+AU  - Turcan, Alistair
+AU  - Dorans, Elizabeth
+AU  - Kwon, Jason
+AU  - Hou, Kangcheng
+AU  - Siwek, Jane
+AU  - Das, Jishnu
+AU  - Chikina, Maria
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.12.01.770660
+UR  - https://doi.org/10.64898/2026.12.01.770660
+KW  - agent
+KW  - llm
+AB  - Agent system that develops computational biology methods by evolving whole codebases against an evaluation script, drawing on literature and auxiliary datasets; one application is perturbation prediction.
+ID  - tusoai
+ER  - 
+
+TY  - UNPB
 TI  - TwinCell: Large Causal Cell Model for Reliable and Interpretable Therapeutic Target Prioritisation
 AU  - Morlot, Jean-Baptiste
 AU  - Dias, Thomaz
@@ -9548,6 +10061,25 @@ KW  - perturbation
 KW  - multi-omics
 KW  - drug-response
 ID  - unipert-g2cp
+ER  - 
+
+TY  - UNPB
+TI  - UniPerturb: a unified end-to-end pipeline for reproducible analysis of consortium-scale single-cell CRISPR screen datasets
+AU  - Silva, Lucas Ferreira da
+AU  - Blaine, Logan
+AU  - Barrera, Alejandro
+AU  - Pushkarev, Olga
+AU  - Nzima, Mpathi
+AU  - Jiang, Evelin
+AU  - Whaling, Ian
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.12.08.772420
+UR  - https://doi.org/10.64898/2026.12.08.772420
+KW  - perturbation
+KW  - scrna-seq
+AB  - IGVF Nextflow pipeline taking single-cell CRISPR screens from reads to perturbation effects with shared metadata and MuData output.
+ID  - uniperturb
 ER  - 
 
 TY  - JOUR
@@ -9775,6 +10307,26 @@ AB  - Announces the 2026 Virtual Cell Challenge: a zero-shot task predicting CRI
 ID  - virtual-cell-challenge-2026
 ER  - 
 
+TY  - UNPB
+TI  - Model evaluation metrics of Virtual Cell Challenge 2026
+AU  - Dobin, Alexander
+AU  - Adduri, Abhinav
+AU  - Sullivan, Jeremy
+AU  - Lyda, Jonathan
+AU  - Mehta, Reshma
+AU  - Leto, Dara E.
+AU  - Datlinger, Paul
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.11.17.767214
+UR  - https://doi.org/10.64898/2026.11.17.767214
+KW  - foundation-model
+KW  - virtual-cell
+KW  - perturbation
+AB  - The six evaluation metrics of the Virtual Cell Challenge 2026, designed to reflect biology, be calibrated on a repeat experiment and resist shortcut solutions.
+ID  - virtual-cell-challenge-2026-metrics
+ER  - 
+
 TY  - JOUR
 TI  - Virtual Cell Challenge: Toward a Turing test for the virtual cell
 AU  - Roohani, Yusuf H.
@@ -9856,6 +10408,24 @@ T2  - Cell
 KW  - virtual-cell
 AB  - ICLR 2026 openreview paper Withdrawal by authors after comments
 ID  - virtual-cells-as-causal-world-models
+ER  - 
+
+TY  - JOUR
+TI  - AI -Powered Virtual Cells and Digital Twins: Decoding Tumour Cell Dynamics and Malignant Differentiation
+AU  - Chai, Yinying
+AU  - Chen, Jingyi
+AU  - Qiao, Jiyue
+AU  - Zhou, Wei
+AU  - Wu, Jingheng
+AU  - Fei, Yiran
+AU  - Ding, Huizhe
+PY  - 2026
+T2  - Cell Proliferation
+DO  - 10.1111/cpr.70302
+UR  - https://doi.org/10.1111/cpr.70302
+KW  - virtual-cell
+AB  - Review separating virtual cells from tumour digital twins in oncology and mapping their capabilities, maturity and integration.
+ID  - virtual-cells-digital-twins-tumour-review
 ER  - 
 
 TY  - JOUR
@@ -10034,6 +10604,20 @@ KW  - gene-regulation
 KW  - scrna-seq
 AB  - Controlled simulation study that turns up one pathology at a time (dropout, confounders, feedback, density and more) to see where causal and correlational GRN inference fail.
 ID  - when-does-grn-inference-break
+ER  - 
+
+TY  - UNPB
+TI  - Where single-cell foundation models help: a public-data benchmark of annotation, in silico perturbation and gene regulatory inference
+AU  - Cupaioli, Francesca
+AU  - Merelli, Ivan
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.11.03.763968
+UR  - https://doi.org/10.64898/2026.11.03.763968
+KW  - foundation-model
+KW  - perturbation
+AB  - Pre-registered benchmark of ten foundation models against task-matched baselines on annotation, in-silico perturbation and GRN inference across public Perturb-seq, organoid, cortex and tumour data.
+ID  - where-scfms-help-public-benchmark
 ER  - 
 
 TY  - JOUR
@@ -10216,4 +10800,18 @@ UR  - https://genomebiology.biomedcentral.com/articles/10.1186/s13059-025-03574-
 KW  - scrna-seq
 KW  - foundation-model
 ID  - zero-shot-evaluation-reveals-limitations-of
+ER  - 
+
+TY  - UNPB
+TI  - Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction
+AU  - Brilli, Danai
+AU  - Georgila, Maria
+PY  - 2026
+T2  - arXiv
+UR  - https://arxiv.org/abs/2612.04139
+KW  - perturbation
+KW  - virtual-cell
+KW  - scrna-seq
+AB  - No pretraining: a kernel retrieves measured responses to related perturbations and a small closed-form reduced-rank operator (0.52M parameters) carries them into the query context.
+ID  - zo-1
 ER  - 
