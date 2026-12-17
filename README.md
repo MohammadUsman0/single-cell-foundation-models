@@ -13,7 +13,7 @@
 
 For each model, the catalogue aims to record what it is, whether you can use it (code, weights, license) and what benchmarks found about it. Titles, years, venues and links are verified against Crossref, OpenAlex, arXiv and bioRxiv with [`scripts/verify.py`](scripts/verify.py).
 
-**346 models** (287 with code) · **273 resources** · **19 venues** · updated 2026-11-23
+**346 models** (287 with code) · **280 resources** · **19 venues** · updated 2026-11-27
 
 Each entry: **name** · title (**venue year**) · tags · links. Machine-readable data: [`docs/data.json`](docs/data.json) · [`exports/`](exports/).
 
@@ -24,6 +24,7 @@ Each entry: **name** · title (**venue year**) · tags · links. Machine-readabl
 
 | Added | Models | Resources |
 |---|---|---|
+| 2026-11-27 | 0 | 7 |
 | 2026-11-23 | 74 | 47 |
 | 2026-10-22 | 102 | 100 |
 | 2026-06-02 | 170 | 126 |
@@ -52,11 +53,11 @@ Every entry records the date it was added (`added`), also in [`exports/`](export
 **Resources**
 
 - [Benchmarks & Evaluation](#benchmarks--evaluation) (127)
-- [Interpretability & Mechanistic Analysis](#interpretability--mechanistic-analysis) (28)
+- [Interpretability & Mechanistic Analysis](#interpretability--mechanistic-analysis) (34)
 - [Datasets & Atlases](#datasets--atlases) (51)
 - [Tools & Software](#tools--software) (10)
 - [Surveys](#surveys) (21)
-- [Perspectives & Commentary](#perspectives--commentary) (29)
+- [Perspectives & Commentary](#perspectives--commentary) (30)
 - [Other References](#other-references) (7)
 - [Where to Publish & Track New Work](#where-to-publish--track-new-work)
 - [Related Lists](#related-lists)
@@ -621,12 +622,17 @@ Every entry records the date it was added (`added`), also in [`exports/`](export
 - Do Geometric Outliers Identify Important Genes in Single-Cell Foundation Models? (**bioRxiv 2026**) · `Interpretability` `Foundation model` `scRNA-seq`
 - Evaluating the ability of spatial transcriptomics foundation models to learn multi-scale spatial variation (**bioRxiv 2026**) · `Interpretability` `Foundation model` `Spatial` · [[code](https://github.com/chitra-lab/SAFFRON)] ![stars](https://img.shields.io/github/stars/chitra-lab/SAFFRON?style=flat-square&label=%E2%98%85)
 - Exhaustive Circuit Mapping of a Single-Cell Foundation Model Reveals Massive Redundancy, Heavy-Tailed Hub Architecture, and Layer-Dependent Differentiation Control (**arXiv 2026**) · `Interpretability` `Foundation model` `scRNA-seq`
-- How different AI models understand cells differently (**bioRxiv 2026**) · `Interpretability` `Foundation model` `scRNA-seq`
+- Ground-truth evaluation of sparse autoencoder features on spatial, single-cell and language-model embeddings (**bioRxiv 2026**) · `Interpretability` `Foundation model` `scRNA-seq` `Spatial`
+- Inflammation-linked aging signals in frozen single-cell foundation models: donor-aware detection and robustness testing (**Biogerontology 2026**) · `Interpretability` `Foundation model` `scRNA-seq` · [[paper](https://doi.org/10.1007/s10522-026-10471-8)]
+- Interpretable attention probing reveals model-specific perceptions of cell states in single-cell foundation models (**Patterns 2026**) · `Interpretability` `Foundation model` `scRNA-seq` · [[paper](https://doi.org/10.1016/j.patter.2026.101716)]
 - Mechanistic Interpretability of Biological Foundation Models: An Empirical Analysis of scGPT Gene-Embedding Geometry (**Research Square 2026**) · `Interpretability` `Foundation model` `scRNA-seq`
 - Multi-Dimensional Spectral Geometry of Biological Knowledge in Single-Cell Transformer Representations (**arXiv 2026**) · `Interpretability` `Foundation model` `scRNA-seq` · [[code](https://github.com/Biodyn-AI/topology-biomechinterp1)] ![stars](https://img.shields.io/github/stars/Biodyn-AI/topology-biomechinterp1?style=flat-square&label=%E2%98%85)
 - Partial-label metric ceilings for evaluating gene regulatory networks inferred from single-cell foundation models (**Biosystems 2026**) · `Interpretability` `Foundation model` `Gene regulation` · [[paper](https://doi.org/10.1016/j.biosystems.2026.105864)]
+- Reading Mechanism off Biological Foundation Models: An Empirical Analysis of Genomic Neighborhood Structure in scGPT Gene Embeddings (**Research Square 2026**) · `Interpretability` `Foundation model` `scRNA-seq`
 - Regulatory Logic in Larger Single-Cell Foundation Models: A Sparse Autoencoder Comparison of scFoundation and Geneformer (**ScienceOpen Preprints 2026**) · `Interpretability` `Foundation model` `Gene regulation` `scRNA-seq`
 - Representing biological concepts as directions in foundation model embeddings (**bioRxiv 2026**) · `Interpretability` `Foundation model`
+- Residual-stream geometry of single-cell foundation models carries incremental gene-regulatory signal across tissues (**BMC Bioinformatics 2026**) · `Interpretability` `Foundation model` `scRNA-seq` `Gene regulation` · [[paper](https://doi.org/10.1186/s12859-026-06538-5)]
+- Rotation, rescaling, or replacement? Decomposing organ adaptation in single-cell transformer representations (**Research Square 2026**) · `Interpretability` `Foundation model` `scRNA-seq`
 - Scoring gene importance by interpreting single-cell foundation models (**Nature Biotechnology 2026**) · `Interpretability` `Foundation model` `scRNA-seq` · [[paper](https://doi.org/10.1038/s41587-026-03112-5)] [[code](https://github.com/Genentech/SIGnature)] ![stars](https://img.shields.io/github/stars/Genentech/SIGnature?style=flat-square&label=%E2%98%85)
 - Sparse autoencoders reveal interpretable cell-type programs in single-cell foundation model representations (**Journal of Biomedical Informatics 2026**) · `Interpretability` `Foundation model` `scRNA-seq` · [[paper](https://doi.org/10.1016/j.jbi.2026.105056)]
 - Sparse autoencoders reveal organized biological knowledge but minimal regulatory logic in single-cell foundation models: a comparative atlas of Geneformer and scGPT (**arXiv 2026**) · `Interpretability` `Gene regulation` · [[paper](https://arxiv.org/abs/2603.02952)]
@@ -634,6 +640,7 @@ Every entry records the date it was added (`added`), also in [`exports/`](export
 - Systematic evaluation of single-cell foundation model interpretability: attention-derived edge scores add no incremental value over gene-level features for perturbation-target prediction (**BMC Genomics 2026**) · `Interpretability` `Foundation model` `Gene regulation` `scRNA-seq` · [[paper](https://doi.org/10.1186/s12864-026-12965-8)] [[code](https://github.com/Biodyn-AI/biomechinterp-framework)] ![stars](https://img.shields.io/github/stars/Biodyn-AI/biomechinterp-framework?style=flat-square&label=%E2%98%85)
 - Virtual-cell models compress unseen intervention geometry through a target-specific generalization bottleneck (**bioRxiv 2026**) · `Interpretability` `Perturbation` `Virtual cell`
 - What topological and geometric structure do biological foundation models learn? Evidence from 141 hypotheses (**PLOS One 2026**) · `Interpretability` `Foundation model` `scRNA-seq` · [[paper](https://doi.org/10.1371/journal.pone.0344826)] [[code](https://github.com/Biodyn-AI/hypotheses)] ![stars](https://img.shields.io/github/stars/Biodyn-AI/hypotheses?style=flat-square&label=%E2%98%85)
+- Where in the spectrum does biology live? A confound audit and a compaction law for gene embeddings of single-cell foundation models (**Research Square 2026**) · `Interpretability` `Foundation model` `scRNA-seq`
 - Discovering Interpretable Biological Concepts in Single-cell RNA-seq Foundation Models (**arXiv 2025**) · `Interpretability` `Foundation model` `scRNA-seq`
 - Sparse Autoencoders Reveal Interpretable Features in Single-Cell Foundation Models (**bioRxiv 2025**) · `Interpretability` `scRNA-seq` `Foundation model` · [[paper](https://www.biorxiv.org/content/10.1101/2025.10.22.681631v1)]
 - Toward a Coherent Virtual Cell Model: Probing Biological World-Model Coherence in Transcriptomic Foundation Models (**NeurIPS 2025**, AI4D3 Workshop) · `Interpretability` `Foundation model` `Virtual cell` `scRNA-seq` · [[paper](https://ai4d3.github.io/2025/papers/26_Toward_a_Coherent_Virtual_C.pdf)]
@@ -734,6 +741,7 @@ Every entry records the date it was added (`added`), also in [`exports/`](export
 ## Perspectives & Commentary
 
 - A world model of the virtual cell (**Cell 2026**) · `Virtual cell` `Foundation model` · [[paper](https://doi.org/10.1016/j.cell.2026.08.042)]
+- Explicit Mechanistic Operators in Predictive Virtual Cells: Evidence, Failure Modes, and a Minimum Falsification Framework for Single-Cell Perturbation Prediction (**Cells 2026**) · `Virtual cell` `Perturbation` `scRNA-seq` · [[paper](https://doi.org/10.3390/cells15181711)]
 - Fifteen challenges for generative AI applications to cell biology (**Cell 2026**) · `Virtual cell` `Generative` · [[paper](https://doi.org/10.1016/j.cell.2026.07.004)]
 - From Equations to Agents: The Artificial Intelligence Virtual Cell Reshaping Precision Oncology (**The Innovation Oncology 2026**) · `Virtual cell` `Agent` · [[paper](https://doi.org/10.59717/j.xinn-oncol.2026.100002)]
 - From modality-specific to compositional foundation models for cell biology (**Cell Systems 2026**) · `Multi-omics` `Foundation model` `Virtual cell` · [[paper](https://doi.org/10.1016/j.cels.2026.101534)]

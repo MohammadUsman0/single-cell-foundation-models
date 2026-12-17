@@ -3131,6 +3131,21 @@ AB  - Inverse model: ranks which perturbation most likely produced an observed c
 ID  - expert
 ER  - 
 
+TY  - JOUR
+TI  - Explicit Mechanistic Operators in Predictive Virtual Cells: Evidence, Failure Modes, and a Minimum Falsification Framework for Single-Cell Perturbation Prediction
+AU  - Stańczak, Mikołaj
+AU  - Niazi, Sarfaraz K.
+PY  - 2026
+T2  - Cells
+DO  - 10.3390/cells15181711
+UR  - https://doi.org/10.3390/cells15181711
+KW  - virtual-cell
+KW  - perturbation
+KW  - scrna-seq
+AB  - Perspective asking whether building known biochemical rules into a virtual cell improves out-of-distribution perturbation prediction over matched controls, with a proposed falsification protocol.
+ID  - explicit-mechanistic-operators-virtual-cells
+ER  - 
+
 TY  - CPAPER
 TI  - From Bias to Breakdown: Benchmarking Failure Mode Analysis of Single-cell RNA Sequencing Foundation Models in Acute Myeloid Leukemia
 AU  - Naziri, Amirreza
@@ -3314,6 +3329,20 @@ KW  - graph
 KW  - scrna-seq
 AB  - Uses a gene-gene knowledge graph to predict responses to single and multigene perturbations, including genes never perturbed in training.
 ID  - gears
+ER  - 
+
+TY  - UNPB
+TI  - Where in the spectrum does biology live? A confound audit and a compaction law for gene embeddings of single-cell foundation models
+AU  - Chen, Liu
+PY  - 2026
+T2  - Research Square
+DO  - 10.21203/rs.3.rs-10598944/
+UR  - https://doi.org/10.21203/rs.3.rs-10598944/v1
+KW  - interpretability
+KW  - foundation-model
+KW  - scrna-seq
+AB  - Audits the gene-embedding tables of seven single-cell transformers and ESM2 for an expression-abundance confound, analogous to token frequency in language models.
+ID  - gene-embedding-spectrum-confound-audit
 ER  - 
 
 TY  - JOUR
@@ -3964,6 +3993,20 @@ UR  - https://doi.org/10.1038/s41467-026-73883-7
 KW  - spatial
 AB  - In situ graphene-seq: assay combining chronic electrophysiology with spatial transcriptomics in the same tissue.
 ID  - in-situ-graphene-seq
+ER  - 
+
+TY  - JOUR
+TI  - Inflammation-linked aging signals in frozen single-cell foundation models: donor-aware detection and robustness testing
+AU  - Kendiukhov, Ihor
+PY  - 2026
+T2  - Biogerontology
+DO  - 10.1007/s10522-026-10471-8
+UR  - https://doi.org/10.1007/s10522-026-10471-8
+KW  - interpretability
+KW  - foundation-model
+KW  - scrna-seq
+AB  - A nine-step test of whether frozen scGPT and Geneformer encode donor age in PBMCs: probes, age axes, sparse features, cross-model agreement, feature interventions and composition-matched resampling.
+ID  - inflammation-aging-signals-scfm
 ER  - 
 
 TY  - UNPB
@@ -6220,6 +6263,21 @@ ID  - regvelo
 ER  - 
 
 TY  - JOUR
+TI  - Residual-stream geometry of single-cell foundation models carries incremental gene-regulatory signal across tissues
+AU  - Kendiukhov, Ihor
+PY  - 2026
+T2  - BMC Bioinformatics
+DO  - 10.1186/s12859-026-06538-5
+UR  - https://doi.org/10.1186/s12859-026-06538-5
+KW  - interpretability
+KW  - foundation-model
+KW  - scrna-seq
+KW  - gene-regulation
+AB  - Asks whether distances between gene vectors in the scGPT and Geneformer residual streams predict TRRUST TF-target edges beyond expression confounds, across four Tabula Sapiens tissues.
+ID  - residual-stream-geometry-grn-scfm
+ER  - 
+
+TY  - JOUR
 TI  - Reusability report: transferability of self-supervised learning models from single-cell to spatial transcriptomics
 PY  - 2025
 T2  - Nature Machine Intelligence
@@ -6298,6 +6356,24 @@ KW  - foundation-model
 KW  - scrna-seq
 AB  - Trains sparse autoencoders on every scGPT layer for immune cells and checks the features against cell types, gene sets and PCA.
 ID  - sae-cell-type-programs-scgpt
+ER  - 
+
+TY  - UNPB
+TI  - Ground-truth evaluation of sparse autoencoder features on spatial, single-cell and language-model embeddings
+AU  - Shahsavand, Amirhossein
+AU  - Forghani, Shayan
+AU  - Akbarzadeh, Saba
+AU  - Sabet, Fatemeh Mahdavi
+PY  - 2026
+T2  - bioRxiv
+DO  - 10.64898/2026.10.27.762296
+UR  - https://doi.org/10.64898/2026.10.27.762296
+KW  - interpretability
+KW  - foundation-model
+KW  - scrna-seq
+KW  - spatial
+AB  - Tests whether SAE features that reproduce across seeds are also meaningful, using embeddings with known concepts (cell lineages in spatial and Geneformer embeddings, planted states in synthetic data, token classes in a small language model).
+ID  - sae-ground-truth-evaluation-bio-embeddings
 ER  - 
 
 TY  - GEN
@@ -7051,8 +7127,8 @@ AB  - Large pre-trained model for gene expression enhancement, drug response pre
 ID  - scfoundation
 ER  - 
 
-TY  - UNPB
-TI  - How different AI models understand cells differently
+TY  - JOUR
+TI  - Interpretable attention probing reveals model-specific perceptions of cell states in single-cell foundation models
 AU  - Zhao, Yubo
 AU  - Sun, Duozhi
 AU  - Hao, Minsheng
@@ -7060,10 +7136,11 @@ AU  - Xiong, Yifan
 AU  - Li, Chen
 AU  - Gong, Tieliang
 AU  - Wei, Lei
+AU  - Zhang, Xuegong
 PY  - 2026
-T2  - bioRxiv
-DO  - 10.64898/2026.01.29.702682
-UR  - https://doi.org/10.64898/2026.01.29.702682
+T2  - Patterns
+DO  - 10.1016/j.patter.2026.101716
+UR  - https://doi.org/10.1016/j.patter.2026.101716
 KW  - interpretability
 KW  - foundation-model
 KW  - scrna-seq
@@ -7112,6 +7189,34 @@ KW  - multi-omics
 KW  - generative
 AB  - Single-cell multi-omics, capturing biological insights into genes and cells.
 ID  - scgpt
+ER  - 
+
+TY  - UNPB
+TI  - Rotation, rescaling, or replacement? Decomposing organ adaptation in single-cell transformer representations
+AU  - Chen, Liu
+PY  - 2026
+T2  - Research Square
+DO  - 10.21203/rs.3.rs-10595347/
+UR  - https://doi.org/10.21203/rs.3.rs-10595347/v1
+KW  - interpretability
+KW  - foundation-model
+KW  - scrna-seq
+AB  - Uses scGPT's whole-human, brain and kidney checkpoints, which share one random initialisation, to separate what pretraining writes into gene embeddings from initialisation noise.
+ID  - scgpt-checkpoints-organ-adaptation
+ER  - 
+
+TY  - UNPB
+TI  - Reading Mechanism off Biological Foundation Models: An Empirical Analysis of Genomic Neighborhood Structure in scGPT Gene Embeddings
+AU  - Chen, Liu
+PY  - 2026
+T2  - Research Square
+DO  - 10.21203/rs.3.rs-10462221/
+UR  - https://doi.org/10.21203/rs.3.rs-10462221/v1
+KW  - interpretability
+KW  - foundation-model
+KW  - scrna-seq
+AB  - Checks whether scGPT's static gene embeddings place genomic neighbours (within 1 Mb) closer together, a property the model is never given.
+ID  - scgpt-embeddings-genomic-neighborhood
 ER  - 
 
 TY  - UNPB

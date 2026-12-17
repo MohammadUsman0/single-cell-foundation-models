@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-23",
+ "generated": "2026-11-27",
  "repo": "MohammadUsman0/single-cell-foundation-models",
  "counts": {
   "models": 346,
-  "resources": 273,
+  "resources": 280,
   "venues": 19
  },
  "vocab": {
@@ -16029,6 +16029,32 @@
    "status": "preprint"
   },
   {
+   "id": "explicit-mechanistic-operators-virtual-cells",
+   "kind": "resource",
+   "title": "Explicit Mechanistic Operators in Predictive Virtual Cells: Evidence, Failure Modes, and a Minimum Falsification Framework for Single-Cell Perturbation Prediction",
+   "year": 2026,
+   "venue": "Cells",
+   "type": "perspective",
+   "tags": [
+    "virtual-cell",
+    "perturbation",
+    "scrna-seq"
+   ],
+   "key": "Perspective asking whether building known biochemical rules into a virtual cell improves out-of-distribution perturbation prediction over matched controls, with a proposed falsification protocol.",
+   "links": {
+    "paper": "https://doi.org/10.3390/cells15181711"
+   },
+   "findings": "No study so far isolates the value of a biologically specified operator against capacity-matched and rewired controls under one locked evaluation.",
+   "citation": "Stańczak, Mikołaj, and Sarfaraz K. Niazi. \"Explicit Mechanistic Operators in Predictive Virtual Cells: Evidence, Failure Modes, and a Minimum Falsification Framework for Single-Cell Perturbation Prediction.\" Cells 15, no. 18 (2026): 1711.",
+   "reviewed": false,
+   "added": "2026-11-27",
+   "sources": [
+    "https://doi.org/10.3390/cells15181711"
+   ],
+   "review_basis": "abstract",
+   "status": "published"
+  },
+  {
    "id": "fifteen-challenges-generative-ai-cell-biology",
    "kind": "resource",
    "title": "Fifteen challenges for generative AI applications to cell biology",
@@ -16180,6 +16206,39 @@
    "status": "preprint"
   },
   {
+   "id": "sae-ground-truth-evaluation-bio-embeddings",
+   "kind": "resource",
+   "title": "Ground-truth evaluation of sparse autoencoder features on spatial, single-cell and language-model embeddings",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "type": "interpretability",
+   "tags": [
+    "interpretability",
+    "foundation-model",
+    "scrna-seq",
+    "spatial"
+   ],
+   "key": "Tests whether SAE features that reproduce across seeds are also meaningful, using embeddings with known concepts (cell lineages in spatial and Geneformer embeddings, planted states in synthetic data, token classes in a small language model).",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.10.27.762296"
+   },
+   "evaluates": [
+    "geneformer"
+   ],
+   "findings": "Rotations such as varimax are reproducible but miss most concepts; single SAE fits cover concepts but rarely reproduce; a consensus over several SAE fits gets both, at some cost.",
+   "interp_method": [
+    "sparse-autoencoder"
+   ],
+   "citation": "Shahsavand, Amirhossein, Shayan Forghani, Saba Akbarzadeh, and Fatemeh Mahdavi Sabet. \"Ground-truth evaluation of sparse autoencoder features on spatial, single-cell and language-model embeddings.\" bioRxiv (2026).",
+   "reviewed": false,
+   "added": "2026-11-27",
+   "sources": [
+    "https://doi.org/10.64898/2026.10.27.762296"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
    "id": "harmonised-benchmark-single-cell-spatial-fms",
    "kind": "resource",
    "title": "Harmonised benchmarking of foundation models for single-cell and spatial transcriptomics reveals context-dependent generalisation",
@@ -16241,40 +16300,6 @@
    "review_basis": "abstract",
    "status": "published",
    "github": "pharmbio/colopaint3D"
-  },
-  {
-   "id": "scgenelens-how-models-understand-cells",
-   "kind": "resource",
-   "title": "How different AI models understand cells differently",
-   "year": 2026,
-   "venue": "bioRxiv",
-   "type": "interpretability",
-   "tags": [
-    "interpretability",
-    "foundation-model",
-    "scrna-seq"
-   ],
-   "key": "scGeneLens: sparsifies attention, propagates it across layers and applies integrated gradients to see which gene relations scFoundation and scGPT rely on.",
-   "links": {
-    "preprint": "https://doi.org/10.64898/2026.01.29.702682"
-   },
-   "evaluates": [
-    "scfoundation",
-    "scgpt"
-   ],
-   "findings": "scFoundation leans on cell-type marker relations (sharper cell-type separation), while scGPT leans on shared pathway genes (better transfer across conditions).",
-   "interp_method": [
-    "attention-analysis",
-    "attribution"
-   ],
-   "citation": "Zhao, Yubo, Duozhi Sun, Minsheng Hao, Yifan Xiong, Chen Li, Tieliang Gong, Lei Wei et al. \"How different AI models understand cells differently.\" bioRxiv (2026).",
-   "reviewed": false,
-   "added": "2026-10-22",
-   "sources": [
-    "https://doi.org/10.64898/2026.01.29.702682"
-   ],
-   "review_basis": "abstract",
-   "status": "preprint"
   },
   {
    "id": "probing-limits-of-representation-readout-review",
@@ -16356,6 +16381,81 @@
    "review_basis": "abstract",
    "status": "published",
    "github": "LiuLab-Bioelectronics-Harvard/Graphene_seq"
+  },
+  {
+   "id": "inflammation-aging-signals-scfm",
+   "kind": "resource",
+   "title": "Inflammation-linked aging signals in frozen single-cell foundation models: donor-aware detection and robustness testing",
+   "year": 2026,
+   "venue": "Biogerontology",
+   "type": "interpretability",
+   "tags": [
+    "interpretability",
+    "foundation-model",
+    "scrna-seq"
+   ],
+   "key": "A nine-step test of whether frozen scGPT and Geneformer encode donor age in PBMCs: probes, age axes, sparse features, cross-model agreement, feature interventions and composition-matched resampling.",
+   "links": {
+    "paper": "https://doi.org/10.1007/s10522-026-10471-8",
+    "preprint": "https://doi.org/10.21203/rs.3.rs-9289672/v1"
+   },
+   "evaluates": [
+    "scgpt",
+    "geneformer"
+   ],
+   "findings": "Age is readable from the embeddings, but a 50-component PCA of expression matches or beats the best foundation-model probe in all five cohorts.",
+   "interp_method": [
+    "probing",
+    "sparse-autoencoder"
+   ],
+   "citation": "Kendiukhov, Ihor. \"Inflammation-linked aging signals in frozen single-cell foundation models: donor-aware detection and robustness testing.\" Biogerontology 27, no. 4 (2026): 132.",
+   "reviewed": false,
+   "added": "2026-11-27",
+   "sources": [
+    "https://doi.org/10.1007/s10522-026-10471-8",
+    "https://doi.org/10.21203/rs.3.rs-9289672/v1"
+   ],
+   "review_basis": "abstract",
+   "status": "published"
+  },
+  {
+   "id": "scgenelens-how-models-understand-cells",
+   "kind": "resource",
+   "aliases": [
+    "How different AI models understand cells differently"
+   ],
+   "title": "Interpretable attention probing reveals model-specific perceptions of cell states in single-cell foundation models",
+   "year": 2026,
+   "venue": "Patterns",
+   "type": "interpretability",
+   "tags": [
+    "interpretability",
+    "foundation-model",
+    "scrna-seq"
+   ],
+   "key": "scGeneLens: sparsifies attention, propagates it across layers and applies integrated gradients to see which gene relations scFoundation and scGPT rely on.",
+   "links": {
+    "paper": "https://doi.org/10.1016/j.patter.2026.101716",
+    "preprint": "https://doi.org/10.64898/2026.01.29.702682"
+   },
+   "evaluates": [
+    "scfoundation",
+    "scgpt"
+   ],
+   "findings": "scFoundation leans on cell-type marker relations (sharper cell-type separation), while scGPT leans on shared pathway genes (better transfer across conditions).",
+   "interp_method": [
+    "attention-analysis",
+    "attribution"
+   ],
+   "citation": "Zhao, Yubo, Duozhi Sun, Minsheng Hao, Yifan Xiong, Chen Li, Tieliang Gong, Lei Wei, and Xuegong Zhang. \"Interpretable attention probing reveals model-specific perceptions of cell states in single-cell foundation models.\" Patterns (2026): 101716.",
+   "reviewed": false,
+   "added": "2026-10-22",
+   "sources": [
+    "https://doi.org/10.1016/j.patter.2026.101716",
+    "https://doi.org/10.64898/2026.01.29.702682"
+   ],
+   "review_basis": "abstract",
+   "status": "published"
   },
   {
    "id": "interpretation-extrapolation-and-perturbation-of-single",
@@ -17009,6 +17109,38 @@
    "status": "preprint"
   },
   {
+   "id": "scgpt-embeddings-genomic-neighborhood",
+   "kind": "resource",
+   "title": "Reading Mechanism off Biological Foundation Models: An Empirical Analysis of Genomic Neighborhood Structure in scGPT Gene Embeddings",
+   "year": 2026,
+   "venue": "Research Square",
+   "type": "interpretability",
+   "tags": [
+    "interpretability",
+    "foundation-model",
+    "scrna-seq"
+   ],
+   "key": "Checks whether scGPT's static gene embeddings place genomic neighbours (within 1 Mb) closer together, a property the model is never given.",
+   "links": {
+    "preprint": "https://doi.org/10.21203/rs.3.rs-10462221/v1"
+   },
+   "evaluates": [
+    "scgpt"
+   ],
+   "findings": "A small, reproducible association concentrated below 100 kb (macro-AUROC 0.59; permuted labels give 0.50).",
+   "interp_method": [
+    "geometry"
+   ],
+   "citation": "Chen, Liu. \"Reading Mechanism off Biological Foundation Models: An Empirical Analysis of Genomic Neighborhood Structure in scGPT Gene Embeddings.\" Research Square (2026).",
+   "reviewed": false,
+   "added": "2026-11-27",
+   "sources": [
+    "https://doi.org/10.21203/rs.3.rs-10462221/v1"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
    "id": "reference-cell-design-perturbation-evaluation",
    "kind": "resource",
    "title": "Reference-cell design shapes model evaluation in single-cell perturbation prediction",
@@ -17096,6 +17228,41 @@
    "status": "preprint"
   },
   {
+   "id": "residual-stream-geometry-grn-scfm",
+   "kind": "resource",
+   "title": "Residual-stream geometry of single-cell foundation models carries incremental gene-regulatory signal across tissues",
+   "year": 2026,
+   "venue": "BMC Bioinformatics",
+   "type": "interpretability",
+   "tags": [
+    "interpretability",
+    "foundation-model",
+    "scrna-seq",
+    "gene-regulation"
+   ],
+   "key": "Asks whether distances between gene vectors in the scGPT and Geneformer residual streams predict TRRUST TF-target edges beyond expression confounds, across four Tabula Sapiens tissues.",
+   "links": {
+    "paper": "https://doi.org/10.1186/s12859-026-06538-5"
+   },
+   "evaluates": [
+    "scgpt",
+    "geneformer"
+   ],
+   "findings": "Geometry adds a small, null-controlled gain (AUROC 0.60-0.69 with it) that holds under TF-out and target-out splits but not when both are held out.",
+   "interp_method": [
+    "geometry",
+    "probing"
+   ],
+   "citation": "Kendiukhov, Ihor. \"Residual-stream geometry of single-cell foundation models carries incremental gene-regulatory signal across tissues.\" BMC Bioinformatics 27 (2026): 162.",
+   "reviewed": false,
+   "added": "2026-11-27",
+   "sources": [
+    "https://doi.org/10.1186/s12859-026-06538-5"
+   ],
+   "review_basis": "abstract",
+   "status": "published"
+  },
+  {
    "id": "class-imbalance-scfms",
    "kind": "resource",
    "title": "Rethinking Class Imbalance for Single-Cell Foundation Models: A Systematic Benchmark Across Architectures and Long-Tail Loss Functions",
@@ -17170,6 +17337,38 @@
    "added": "2026-10-22",
    "sources": [
     "https://doi.org/10.64898/2026.08.22.746357"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
+   "id": "scgpt-checkpoints-organ-adaptation",
+   "kind": "resource",
+   "title": "Rotation, rescaling, or replacement? Decomposing organ adaptation in single-cell transformer representations",
+   "year": 2026,
+   "venue": "Research Square",
+   "type": "interpretability",
+   "tags": [
+    "interpretability",
+    "foundation-model",
+    "scrna-seq"
+   ],
+   "key": "Uses scGPT's whole-human, brain and kidney checkpoints, which share one random initialisation, to separate what pretraining writes into gene embeddings from initialisation noise.",
+   "links": {
+    "preprint": "https://doi.org/10.21203/rs.3.rs-10595347/v1"
+   },
+   "evaluates": [
+    "scgpt"
+   ],
+   "findings": "About 80% of initialisation variance remains in every gene-embedding matrix, and organ adaptation is not a rotation or rescaling of shared axes.",
+   "interp_method": [
+    "geometry"
+   ],
+   "citation": "Chen, Liu. \"Rotation, rescaling, or replacement? Decomposing organ adaptation in single-cell transformer representations.\" Research Square (2026).",
+   "reviewed": false,
+   "added": "2026-11-27",
+   "sources": [
+    "https://doi.org/10.21203/rs.3.rs-10595347/v1"
    ],
    "review_basis": "abstract",
    "status": "preprint"
@@ -18436,6 +18635,35 @@
    "added": "2026-10-22",
    "sources": [
     "https://arxiv.org/abs/2605.04930"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
+   "id": "gene-embedding-spectrum-confound-audit",
+   "kind": "resource",
+   "title": "Where in the spectrum does biology live? A confound audit and a compaction law for gene embeddings of single-cell foundation models",
+   "year": 2026,
+   "venue": "Research Square",
+   "type": "interpretability",
+   "tags": [
+    "interpretability",
+    "foundation-model",
+    "scrna-seq"
+   ],
+   "key": "Audits the gene-embedding tables of seven single-cell transformers and ESM2 for an expression-abundance confound, analogous to token frequency in language models.",
+   "links": {
+    "preprint": "https://doi.org/10.21203/rs.3.rs-10598944/v1"
+   },
+   "findings": "The leading axis of most count-trained models mainly encodes gene abundance; removing it improves retrieval of curated relations, and abundance-matched negatives remove about a third of the apparent margin.",
+   "interp_method": [
+    "geometry"
+   ],
+   "citation": "Chen, Liu. \"Where in the spectrum does biology live? A confound audit and a compaction law for gene embeddings of single-cell foundation models.\" Research Square (2026).",
+   "reviewed": false,
+   "added": "2026-11-27",
+   "sources": [
+    "https://doi.org/10.21203/rs.3.rs-10598944/v1"
    ],
    "review_basis": "abstract",
    "status": "preprint"
