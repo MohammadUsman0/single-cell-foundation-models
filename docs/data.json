@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-23",
+ "generated": "2026-12-17",
  "repo": "MohammadUsman0/single-cell-foundation-models",
  "counts": {
-  "models": 346,
-  "resources": 273,
+  "models": 363,
+  "resources": 297,
   "venues": 19
  },
  "vocab": {
@@ -780,6 +780,49 @@
    "status": "preprint"
   },
   {
+   "id": "bipert",
+   "kind": "model",
+   "name": "BiPert",
+   "title": "How Far Can Linear Go? BiPert, a Unified Framework for Single-Cell Perturbation Modelling",
+   "year": 2026,
+   "venue": "arXiv",
+   "category": "perturbation",
+   "tags": [
+    "perturbation",
+    "scrna-seq"
+   ],
+   "modality": "Perturb-seq",
+   "key": "Linear model splitting responses into shared and perturbation-specific parts, used both forward (predict responses in unseen cell lines, few-shot variant) and inverse (identify the perturbed gene).",
+   "links": {
+    "preprint": "https://arxiv.org/abs/2611.31227",
+    "code": "https://github.com/bach-zouk/BiPert"
+   },
+   "citation": "Sharma, Abhishek and Aleksej Zelezniak. \"How Far Can Linear Go? BiPert, a Unified Framework for Single-Cell Perturbation Modelling.\" arXiv (2026).",
+   "reviewed": false,
+   "inputs": [
+    "expression",
+    "perturbation"
+   ],
+   "outputs": [
+    "perturbation-response",
+    "gene-prioritization"
+   ],
+   "architecture_family": "other",
+   "perturbation_type": [
+    "genetic"
+   ],
+   "generalization": [
+    "unseen-cell-context"
+   ],
+   "added": "2026-12-17",
+   "sources": [
+    "https://arxiv.org/abs/2611.31227"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint",
+   "github": "bach-zouk/BiPert"
+  },
+  {
    "id": "blueprint-embedding",
    "kind": "model",
    "name": "Blueprint embedding",
@@ -933,6 +976,50 @@
    "review_basis": "abstract",
    "status": "published",
    "github": "iamjiboya/CAPTAIN"
+  },
+  {
+   "id": "car-cellgemma",
+   "kind": "model",
+   "name": "CAR-CellGemma",
+   "title": "Single-cell perturbation and outcome prediction in CAR-T therapy with CAR-CellGemma",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "category": "perturbation",
+   "tags": [
+    "perturbation",
+    "llm",
+    "scrna-seq"
+   ],
+   "modality": "scRNA-seq (CAR-T)",
+   "key": "CellGemma backbone adapted with LoRA and FiLM on 49 CAR-T cohorts (5.5M cells) to predict transcriptome-wide perturbation residuals linked to clinical outcome.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.12.09.772501",
+    "code": "https://github.com/Lings01/CAR-CellGemma"
+   },
+   "citation": "Ling, Rongsong, Caihua Zhang, Guanghua Zhou, Gan Xiong, Kang Li, Demeng Chen, Maosheng Cheng et al. \"Single-cell perturbation and outcome prediction in CAR-T therapy with CAR-CellGemma.\" bioRxiv (2026).",
+   "reviewed": false,
+   "inputs": [
+    "expression",
+    "perturbation",
+    "text"
+   ],
+   "outputs": [
+    "perturbation-response"
+   ],
+   "architecture_family": "transformer-decoder",
+   "perturbation_type": [
+    "genetic"
+   ],
+   "generalization": [
+    "unseen-perturbation"
+   ],
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.12.09.772501"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint",
+   "github": "Lings01/CAR-CellGemma"
   },
   {
    "id": "cautrigger",
@@ -1153,6 +1240,54 @@
    "review_basis": "abstract",
    "status": "preprint",
    "github": "ZhaokangLiang123/CellCanon"
+  },
+  {
+   "id": "cellgemma",
+   "kind": "model",
+   "name": "CellGemma",
+   "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "category": "perturbation",
+   "tags": [
+    "perturbation",
+    "llm",
+    "virtual-cell",
+    "foundation-model",
+    "scrna-seq"
+   ],
+   "modality": "scRNA-seq (perturbation)",
+   "key": "Gemma-based autoregressive model pretrained on ~564M cells (500B tokens) that predicts each perturbation's deviation from the average response, fine-tuned across drug, genetic, cytokine and clinical perturbations.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.12.02.770332",
+    "weights": "https://huggingface.co/google/cellgemma-e4b"
+   },
+   "citation": "Wang, Eric, Parsa Mahmoudieh, Wei Zhou, Daniel Zhu, Samuel Alber, Michael Galkin, Lukas Fesser et al. \"Predicting Transcriptional Responses to Diverse Perturbations with CellGemma.\" bioRxiv (2026).",
+   "reviewed": false,
+   "inputs": [
+    "expression",
+    "perturbation",
+    "text"
+   ],
+   "outputs": [
+    "perturbation-response"
+   ],
+   "architecture_family": "transformer-decoder",
+   "perturbation_type": [
+    "genetic",
+    "chemical",
+    "cytokine"
+   ],
+   "generalization": [
+    "unseen-perturbation",
+    "unseen-cell-context"
+   ],
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.12.02.770332"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
   },
   {
    "id": "cellina",
@@ -1458,6 +1593,46 @@
    "status": "preprint"
   },
   {
+   "id": "centigraph",
+   "kind": "model",
+   "name": "CentiGraph",
+   "title": "CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "category": "proteomics",
+   "tags": [
+    "proteomics",
+    "spatial",
+    "imaging",
+    "graph",
+    "foundation-model"
+   ],
+   "modality": "Spatial proteomics",
+   "key": "Self-supervised graph transformer with cells as tokens, pretrained on ~204M cells from 18 fluorescence sources with masked-marker reconstruction and a DINO objective.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.12.10.773108",
+    "code": "https://github.com/s4n9hyun/CentiGraph"
+   },
+   "citation": "Lee, Sanghyun, Seungho Han, and Kwangsoo Kim. \"CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics.\" bioRxiv (2026).",
+   "reviewed": false,
+   "inputs": [
+    "protein-abundance",
+    "spatial-coordinates",
+    "cell-image"
+   ],
+   "outputs": [
+    "cell-embedding"
+   ],
+   "architecture_family": "transformer-encoder",
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.12.10.773108"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint",
+   "github": "s4n9hyun/CentiGraph"
+  },
+  {
    "id": "cfm-gp",
    "kind": "model",
    "name": "CFM-GP",
@@ -1750,6 +1925,45 @@
    "github": "poseidonchan/CloneOT"
   },
   {
+   "id": "cmc-vae",
+   "kind": "model",
+   "name": "CMC-VAE",
+   "title": "Multi-omics causal deep learning reveals regulatory structure while interventions refine perturbation predictions",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "category": "grn",
+   "tags": [
+    "gene-regulation",
+    "multi-omics",
+    "proteomics",
+    "perturbation"
+   ],
+   "modality": "CITE-seq",
+   "key": "Cross-modal causal VAE trained on ~0.8M CITE-seq cells that learns a gene-protein network in latent space and translates knockout RNA responses into protein responses.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.11.22.768440",
+    "code": "https://github.com/goodarzilab/CrossModalCausal-VAE"
+   },
+   "citation": "Goudarzi, Shervin, Vikram Nandi, Nuo Liu, and Hani Goodarzi. \"Multi-omics causal deep learning reveals regulatory structure while interventions refine perturbation predictions.\" bioRxiv (2026).",
+   "reviewed": false,
+   "inputs": [
+    "expression",
+    "protein-abundance"
+   ],
+   "outputs": [
+    "gene-regulatory-network",
+    "perturbation-response"
+   ],
+   "architecture_family": "vae",
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.11.22.768440"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint",
+   "github": "goodarzilab/CrossModalCausal-VAE"
+  },
+  {
    "id": "coladan",
    "kind": "model",
    "name": "Coladan",
@@ -1940,6 +2154,45 @@
    ],
    "review_basis": "abstract",
    "status": "published"
+  },
+  {
+   "id": "cytap",
+   "kind": "model",
+   "name": "CYTAP",
+   "title": "Task-aligned foundation model representations enable single-cell cytokine response inference",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "category": "perturbation",
+   "tags": [
+    "perturbation",
+    "scrna-seq",
+    "foundation-model"
+   ],
+   "modality": "scRNA-seq (cytokine)",
+   "key": "Classifier on frozen foundation-model embeddings (State SE, scFoundation) that scores cells' responses to 90 cytokines relative to donor-matched control baselines.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.11.26.769597",
+    "code": "https://github.com/CB-postech/CYTAP"
+   },
+   "citation": "Jeong, Yujin L. and Jong Kyoung Kim. \"Task-aligned foundation model representations enable single-cell cytokine response inference.\" bioRxiv (2026).",
+   "reviewed": false,
+   "inputs": [
+    "expression"
+   ],
+   "outputs": [
+    "perturbation-response"
+   ],
+   "architecture_family": "other",
+   "perturbation_type": [
+    "cytokine"
+   ],
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.11.26.769597"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint",
+   "github": "CB-postech/CYTAP"
   },
   {
    "id": "cytobert",
@@ -2143,6 +2396,42 @@
    "review_basis": "abstract",
    "status": "published",
    "github": "bliulab/DECANT"
+  },
+  {
+   "id": "deepspatial",
+   "kind": "model",
+   "name": "DeepSpatial",
+   "title": "Reconstructing 3D Spatial Omics at Single-Cell Resolution",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "category": "spatial",
+   "tags": [
+    "spatial",
+    "generative"
+   ],
+   "modality": "Spatial transcriptomics (3D)",
+   "key": "Optimal-transport flow matching across tissue depth that reconstructs continuous 3D single-cell spatial omics between measured sections.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.04.28.721395",
+    "code": "https://github.com/yyh030806/DeepSpatial"
+   },
+   "citation": "Yang, Yuhang, Yiming Luo, Kai Zhang, Yonggan Bu, Haoxin Peng, Rui Yan, Qi Liu et al. \"Reconstructing 3D Spatial Omics at Single-Cell Resolution.\" bioRxiv (2026).",
+   "reviewed": false,
+   "inputs": [
+    "expression",
+    "spatial-coordinates"
+   ],
+   "outputs": [
+    "generated-cells"
+   ],
+   "architecture_family": "flow-matching",
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.04.28.721395"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint",
+   "github": "yyh030806/DeepSpatial"
   },
   {
    "id": "deepspot-m",
@@ -2624,6 +2913,54 @@
    "review_basis": "abstract",
    "status": "preprint",
    "github": "sanjukta7/sc-evae"
+  },
+  {
+   "id": "fusepert",
+   "kind": "model",
+   "name": "FusePert",
+   "title": "FusePert predicts transcriptional responses by integrating gene descriptions, prior knowledge graphs and expression profiles",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "category": "perturbation",
+   "tags": [
+    "perturbation",
+    "scrna-seq",
+    "graph",
+    "text"
+   ],
+   "modality": "Perturb-seq",
+   "key": "Treats each gene as both perturbation target and readout, combining expression, language-model embeddings of gene descriptions and several prior graphs in a multi-graph transformer.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.12.13.773655",
+    "code": "https://github.com/RucDongLab/FusePert"
+   },
+   "citation": "Dong, Kangning and Shihua Zhang. \"FusePert predicts transcriptional responses by integrating gene descriptions, prior knowledge graphs and expression profiles.\" bioRxiv (2026).",
+   "reviewed": false,
+   "inputs": [
+    "expression",
+    "perturbation",
+    "text",
+    "prior-network"
+   ],
+   "outputs": [
+    "perturbation-response"
+   ],
+   "architecture_family": "transformer-encoder",
+   "perturbation_type": [
+    "genetic",
+    "combination"
+   ],
+   "generalization": [
+    "unseen-perturbation",
+    "unseen-cell-context"
+   ],
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.12.13.773655"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint",
+   "github": "RucDongLab/FusePert"
   },
   {
    "id": "gardener",
@@ -3199,6 +3536,51 @@
    "status": "published"
   },
   {
+   "id": "kipert",
+   "kind": "model",
+   "name": "KiPERT",
+   "title": "KiPERT predicts responses to single- and double-gene perturbations and transfers perturbation effects across cell lines",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "category": "perturbation",
+   "tags": [
+    "perturbation",
+    "scrna-seq"
+   ],
+   "modality": "Perturb-seq",
+   "key": "Kernel regression over biological similarity kernels for unseen single and double knockouts; optimal transport between control cells moves effects to a new cell line.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.11.19.767987",
+    "code": "https://github.com/qlyu1/KiPERT"
+   },
+   "citation": "Liang, Qiantong, Yi Wang, and Qing Rex Lyu. \"KiPERT predicts responses to single- and double-gene perturbations and transfers perturbation effects across cell lines.\" bioRxiv (2026).",
+   "reviewed": false,
+   "inputs": [
+    "expression",
+    "perturbation",
+    "prior-network"
+   ],
+   "outputs": [
+    "perturbation-response"
+   ],
+   "architecture_family": "other",
+   "perturbation_type": [
+    "genetic",
+    "combination"
+   ],
+   "generalization": [
+    "unseen-perturbation",
+    "unseen-cell-context"
+   ],
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.11.19.767987"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint",
+   "github": "qlyu1/KiPERT"
+  },
+  {
    "id": "labcompass",
    "kind": "model",
    "name": "LabCompass",
@@ -3235,6 +3617,43 @@
    "review_basis": "abstract",
    "status": "preprint",
    "github": "theislab/LabCompass"
+  },
+  {
+   "id": "laminar",
+   "kind": "model",
+   "name": "Laminar",
+   "title": "Laminar: Querying Biology at Any Scale with Tissue Embedding Fields",
+   "year": 2026,
+   "venue": "arXiv",
+   "category": "spatial",
+   "tags": [
+    "spatial",
+    "foundation-model"
+   ],
+   "modality": "Imaging-based spatial transcriptomics",
+   "key": "Computes a tissue embedding field, one context vector per transcript, so any region is embedded by summing its transcripts' vectors and the spatial unit is chosen at query time.",
+   "links": {
+    "preprint": "https://arxiv.org/abs/2612.12003",
+    "code": "https://github.com/gerstung-lab/laminar",
+    "weights": "https://huggingface.co/Elihei/laminar-b"
+   },
+   "citation": "Heidari, Elyas, Mohammad Tinati, Darui Jin, Vahid Balazadeh-Meresht, Domenico Calafato, Oliver Stegle, and Moritz Gerstung. \"Laminar: Querying Biology at Any Scale with Tissue Embedding Fields.\" arXiv (2026).",
+   "reviewed": false,
+   "inputs": [
+    "expression",
+    "spatial-coordinates"
+   ],
+   "outputs": [
+    "cell-embedding"
+   ],
+   "architecture_family": "other",
+   "added": "2026-12-17",
+   "sources": [
+    "https://arxiv.org/abs/2612.12003"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint",
+   "github": "gerstung-lab/laminar"
   },
   {
    "id": "latent-causal-diffusions",
@@ -3288,6 +3707,41 @@
    "review_basis": "abstract",
    "status": "published",
    "github": "larslorch/lcd-clipr"
+  },
+  {
+   "id": "lecellmodel",
+   "kind": "model",
+   "name": "LeCellModel",
+   "title": "LeCellModel: Interpretable Density Estimation over the Gene Expression Manifold",
+   "year": 2026,
+   "venue": "arXiv",
+   "category": "scrna",
+   "tags": [
+    "scrna-seq",
+    "generative"
+   ],
+   "modality": "scRNA-seq",
+   "key": "JEPA-style encoder with an isotropic Gaussian latent whose Jacobian log-volume scores how typical a cell state is, for density estimation and rare-state detection.",
+   "links": {
+    "preprint": "https://arxiv.org/abs/2611.30955",
+    "code": "https://github.com/gilk717/lecellmodel_paper"
+   },
+   "citation": "Karin, Gil, Artemii Bakulin, and Nir Yosef. \"LeCellModel: Interpretable Density Estimation over the Gene Expression Manifold.\" arXiv (2026).",
+   "reviewed": false,
+   "inputs": [
+    "expression"
+   ],
+   "outputs": [
+    "cell-embedding"
+   ],
+   "architecture_family": "other",
+   "added": "2026-12-17",
+   "sources": [
+    "https://arxiv.org/abs/2611.30955"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint",
+   "github": "gilk717/lecellmodel_paper"
   },
   {
    "id": "lincs-scgpt",
@@ -3994,6 +4448,51 @@
    "github": "Genentech/pascient"
   },
   {
+   "id": "past",
+   "kind": "model",
+   "name": "PAST",
+   "aliases": [
+    "PAST: A multimodal single-cell foundation model for histopathology and spatial transcriptomics in cancer"
+   ],
+   "title": "Single-cell morpho-molecular foundation modeling from histopathology with PAST",
+   "year": 2026,
+   "venue": "Cell Systems",
+   "category": "multimodal",
+   "tags": [
+    "histology",
+    "spatial",
+    "foundation-model"
+   ],
+   "modality": "Histopathology + single-cell transcriptomics (cancer)",
+   "architecture": "Multimodal image-expression foundation model",
+   "key": "Pan-cancer model jointly encoding cell morphology and expression to predict single-cell expression and virtual staining from routine slides.",
+   "links": {
+    "paper": "https://doi.org/10.1016/j.cels.2026.101786",
+    "preprint": "https://arxiv.org/abs/2507.06418"
+   },
+   "model_card": {
+    "pretraining_cells": "20M paired image-transcriptome cells"
+   },
+   "citation": "Yang, Changchun, Haoyang Li, Yushuai Wu, Yilan Zhang, Yifeng Jiao, Yu Zhang, Rihan Huang et al. \"Single-cell morpho-molecular foundation modeling from histopathology with PAST.\" Cell Systems (2026): 101786.",
+   "reviewed": false,
+   "inputs": [
+    "histology-image",
+    "expression"
+   ],
+   "outputs": [
+    "expression-prediction",
+    "cell-embedding"
+   ],
+   "code_status": "none-found",
+   "added": "2026-10-22",
+   "sources": [
+    "https://doi.org/10.1016/j.cels.2026.101786",
+    "https://arxiv.org/abs/2507.06418"
+   ],
+   "review_basis": "abstract",
+   "status": "published"
+  },
+  {
    "id": "pertadapt",
    "kind": "model",
    "name": "PertAdapt",
@@ -4084,6 +4583,53 @@
    "review_basis": "abstract",
    "status": "published",
    "github": "Panda-myj/PertDiff"
+  },
+  {
+   "id": "pertomni",
+   "kind": "model",
+   "name": "PertOmni",
+   "title": "Learning Perturbation Effects Through Contrastive Alignment of Multimodal Biological Embeddings",
+   "year": 2026,
+   "venue": "Bioinformatics",
+   "category": "perturbation",
+   "tags": [
+    "perturbation",
+    "scrna-seq",
+    "text",
+    "imaging"
+   ],
+   "modality": "scRNA-seq (perturbation)",
+   "key": "CLIP-style alignment of transcriptomic perturbation signatures with text embeddings of gene and compound descriptions and with Cell Painting image embeddings.",
+   "links": {
+    "paper": "https://doi.org/10.1093/bioinformatics/btag915",
+    "code": "https://github.com/VivLon/PertOmni_codes"
+   },
+   "citation": "Long, Wenxin, Tianyu Liu, Artur Szałata, Fabian J Theis, Lingzhou Xue, and Hongyu Zhao. \"Learning Perturbation Effects Through Contrastive Alignment of Multimodal Biological Embeddings.\" Bioinformatics (2026).",
+   "reviewed": false,
+   "inputs": [
+    "expression",
+    "perturbation",
+    "text",
+    "cell-image"
+   ],
+   "outputs": [
+    "perturbation-response"
+   ],
+   "architecture_family": "contrastive-dual-encoder",
+   "perturbation_type": [
+    "genetic",
+    "chemical"
+   ],
+   "generalization": [
+    "cross-dataset"
+   ],
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.1093/bioinformatics/btag915"
+   ],
+   "review_basis": "abstract",
+   "status": "published",
+   "github": "VivLon/PertOmni_codes"
   },
   {
    "id": "perttf",
@@ -5006,6 +5552,51 @@
    "review_basis": "abstract",
    "status": "published",
    "github": "theislab/regvelo"
+  },
+  {
+   "id": "relay",
+   "kind": "model",
+   "name": "RELAY",
+   "title": "Transferring Dense Response Contrasts to Distinguish Unseen Perturbations",
+   "year": 2026,
+   "venue": "arXiv",
+   "category": "perturbation",
+   "tags": [
+    "perturbation",
+    "scrna-seq"
+   ],
+   "modality": "scRNA-seq (perturbation)",
+   "key": "Lightweight non-LLM predictor of differential expression and direction of change: anchors on each gene's typical training response and transfers dense response contrasts over a knowledge kernel.",
+   "links": {
+    "preprint": "https://arxiv.org/abs/2611.37414",
+    "code": "https://github.com/Cyto-System/Cyto.Perturbation"
+   },
+   "citation": "Zheng, Haoran, Sheng Yin, Yunlong Bie, Qiuyi Li, Yuan He, Yong Zhang, Yan Gao et al. \"Transferring Dense Response Contrasts to Distinguish Unseen Perturbations.\" arXiv (2026).",
+   "reviewed": false,
+   "inputs": [
+    "expression",
+    "perturbation",
+    "prior-network"
+   ],
+   "outputs": [
+    "perturbation-response"
+   ],
+   "architecture_family": "other",
+   "perturbation_type": [
+    "genetic",
+    "chemical"
+   ],
+   "generalization": [
+    "unseen-perturbation",
+    "unseen-cell-context"
+   ],
+   "added": "2026-12-17",
+   "sources": [
+    "https://arxiv.org/abs/2611.37414"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint",
+   "github": "Cyto-System/Cyto.Perturbation"
   },
   {
    "id": "perturbation-response-decomposition",
@@ -6518,6 +7109,53 @@
    "github": "yzhong36/spaGFM"
   },
   {
+   "id": "sparsekg-flow",
+   "kind": "model",
+   "name": "SparseKG-Flow",
+   "title": "SparseKG-Flow: A Virtual Cell Generative Architecture Unifying Structural Causal Models and Knowledge Graph Priors for Single-Cell Drug Perturbation Prediction",
+   "year": 2026,
+   "venue": "Advanced Science",
+   "category": "perturbation",
+   "tags": [
+    "perturbation",
+    "drug-response",
+    "virtual-cell",
+    "graph",
+    "generative"
+   ],
+   "modality": "scRNA-seq (drug perturbation)",
+   "key": "Generative drug-response model: sparse gated drug encoder, a drug-target-pathway graph adapter and a residual flow decoder, evaluated on unseen drugs and cell lines in Tahoe-100M.",
+   "links": {
+    "paper": "https://doi.org/10.1002/advs.78922"
+   },
+   "citation": "Peng, Chongxiao, Menglong Gao, Xinkang Li, Ke Zhang, Hongliang Duan, Henry H. Y. Tong, Yuguang Mu et al. \"SparseKG-Flow: A Virtual Cell Generative Architecture Unifying Structural Causal Models and Knowledge Graph Priors for Single-Cell Drug Perturbation Prediction.\" Advanced Science (2026).",
+   "reviewed": false,
+   "inputs": [
+    "expression",
+    "perturbation",
+    "prior-network"
+   ],
+   "outputs": [
+    "perturbation-response",
+    "generated-cells"
+   ],
+   "architecture_family": "flow-matching",
+   "code_status": "none-found",
+   "perturbation_type": [
+    "chemical"
+   ],
+   "generalization": [
+    "unseen-perturbation",
+    "unseen-cell-context"
+   ],
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.1002/advs.78922"
+   ],
+   "review_basis": "abstract",
+   "status": "published"
+  },
+  {
    "id": "spatialformer",
    "kind": "model",
    "name": "SpatialFormer",
@@ -7124,6 +7762,44 @@
    "github": "QiangweiPeng/stVCR"
   },
   {
+   "id": "sudoku",
+   "kind": "model",
+   "name": "SUDOKU",
+   "title": "Sudoku: Understanding Spatial Organization of Tissue by Learning to Generate",
+   "year": 2026,
+   "venue": "arXiv",
+   "category": "spatial",
+   "tags": [
+    "spatial",
+    "foundation-model",
+    "generative"
+   ],
+   "modality": "Spatial transcriptomics",
+   "key": "Spatial foundation model trained by discrete denoising of hierarchical cell-state tokens given their neighbours, across the full masking range, so one model both embeds and generates tissue.",
+   "links": {
+    "preprint": "https://arxiv.org/abs/2611.37044",
+    "code": "https://github.com/Cyto-System/Cyto.Spatial"
+   },
+   "citation": "Chen, Mo, Junjie Pang, Adi Lin, Erpai Luo, Zhen Li, Yuxiang Li, Tao Qin et al. \"Sudoku: Understanding Spatial Organization of Tissue by Learning to Generate.\" arXiv (2026).",
+   "reviewed": false,
+   "inputs": [
+    "expression",
+    "spatial-coordinates"
+   ],
+   "outputs": [
+    "cell-embedding",
+    "generated-cells"
+   ],
+   "architecture_family": "diffusion",
+   "added": "2026-12-17",
+   "sources": [
+    "https://arxiv.org/abs/2611.37044"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint",
+   "github": "Cyto-System/Cyto.Spatial"
+  },
+  {
    "id": "svc",
    "kind": "model",
    "name": "SVC",
@@ -7345,6 +8021,41 @@
    "review_basis": "repo",
    "status": "published",
    "github": "czi-ai/transcriptformer"
+  },
+  {
+   "id": "tusoai",
+   "kind": "model",
+   "name": "TusoAI",
+   "title": "Towards automated development of computational biology methods",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "category": "agents",
+   "tags": [
+    "agent",
+    "llm"
+   ],
+   "modality": "Multiple",
+   "key": "Agent system that develops computational biology methods by evolving whole codebases against an evaluation script, drawing on literature and auxiliary datasets; one application is perturbation prediction.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.12.01.770660",
+    "code": "https://github.com/Alistair-Turcan/TusoAI"
+   },
+   "citation": "Turcan, Alistair, Elizabeth Dorans, Jason Kwon, Kangcheng Hou, Jane Siwek, Jishnu Das, Maria Chikina et al. \"Towards automated development of computational biology methods.\" bioRxiv (2026).",
+   "reviewed": false,
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "architecture_family": "agent",
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.12.01.770660"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint",
+   "github": "Alistair-Turcan/TusoAI"
   },
   {
    "id": "twincell",
@@ -7980,6 +8691,52 @@
    "added": "2026-06-02",
    "sources": [
     "https://www.biorxiv.org/content/10.64898/2026.04.12.718016v1"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
+   "id": "zo-1",
+   "kind": "model",
+   "name": "Zo-1",
+   "title": "Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction",
+   "year": 2026,
+   "venue": "arXiv",
+   "category": "perturbation",
+   "tags": [
+    "perturbation",
+    "virtual-cell",
+    "scrna-seq"
+   ],
+   "modality": "scRNA-seq (perturbation)",
+   "key": "No pretraining: a kernel retrieves measured responses to related perturbations and a small closed-form reduced-rank operator (0.52M parameters) carries them into the query context.",
+   "links": {
+    "preprint": "https://arxiv.org/abs/2612.04139",
+    "weights": "https://huggingface.co/zolabs/zo1"
+   },
+   "citation": "Brilli, Danai and Maria Georgila. \"Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction.\" arXiv (2026).",
+   "reviewed": false,
+   "inputs": [
+    "expression",
+    "perturbation"
+   ],
+   "outputs": [
+    "perturbation-response",
+    "generated-cells"
+   ],
+   "architecture_family": "other",
+   "perturbation_type": [
+    "genetic",
+    "chemical"
+   ],
+   "generalization": [
+    "unseen-perturbation",
+    "unseen-cell-context",
+    "zero-shot"
+   ],
+   "added": "2026-12-17",
+   "sources": [
+    "https://arxiv.org/abs/2612.04139"
    ],
    "review_basis": "abstract",
    "status": "preprint"
@@ -10455,46 +11212,6 @@
    ],
    "review_basis": "abstract",
    "status": "published"
-  },
-  {
-   "id": "past",
-   "kind": "model",
-   "name": "PAST",
-   "title": "PAST: A multimodal single-cell foundation model for histopathology and spatial transcriptomics in cancer",
-   "year": 2025,
-   "venue": "arXiv",
-   "category": "multimodal",
-   "tags": [
-    "histology",
-    "spatial",
-    "foundation-model"
-   ],
-   "modality": "Histopathology + single-cell transcriptomics (cancer)",
-   "architecture": "Multimodal image-expression foundation model",
-   "key": "Pan-cancer model jointly encoding cell morphology and expression to predict single-cell expression and virtual staining from routine slides.",
-   "links": {
-    "preprint": "https://arxiv.org/abs/2507.06418"
-   },
-   "model_card": {
-    "pretraining_cells": "20M paired image-transcriptome cells"
-   },
-   "citation": "Yang, Changchun, Haoyang Li, Yushuai Wu, Yilan Zhang, Yifeng Jiao, Yu Zhang, Rihan Huang et al. \"PAST: A multimodal single-cell foundation model for histopathology and spatial transcriptomics in cancer.\" arXiv preprint arXiv:2507.06418 (2025).",
-   "reviewed": false,
-   "inputs": [
-    "histology-image",
-    "expression"
-   ],
-   "outputs": [
-    "expression-prediction",
-    "cell-embedding"
-   ],
-   "code_status": "none-found",
-   "added": "2026-10-22",
-   "sources": [
-    "https://arxiv.org/abs/2507.06418"
-   ],
-   "review_basis": "abstract",
-   "status": "preprint"
   },
   {
    "id": "pdgrapher",
@@ -14331,6 +15048,30 @@
    "status": "published"
   },
   {
+   "id": "higpa-himap-seq-atlas",
+   "kind": "resource",
+   "title": "A genome-scale siRNA perturbation atlas mapped by HiMAP-seq",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "type": "dataset",
+   "tags": [
+    "perturbation",
+    "gene-regulation"
+   ],
+   "key": "HiMAP-seq Genetic Perturbation Atlas: arrayed siRNA knockdowns of 9,286 genes profiled by targeted bulk transcriptomics (29,449 transcriptomes).",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.12.07.771289"
+   },
+   "citation": "Wang, Yumei, Xianwen Zhang, Yunfan Luo, Wei Shao, Yan Luo, Shengrong Li, Pan Qin et al. \"A genome-scale siRNA perturbation atlas mapped by HiMAP-seq.\" bioRxiv (2026).",
+   "reviewed": false,
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.12.07.771289"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
    "id": "leakage-aware-perturbation-benchmark",
    "kind": "resource",
    "title": "A leakage-aware benchmark for evaluating chemical and cellular generalization in single-cell perturbation-response prediction",
@@ -14645,6 +15386,29 @@
    "github": "johnsonandjohnson/DeepCellMorpho"
   },
   {
+   "id": "virtual-cells-digital-twins-tumour-review",
+   "kind": "resource",
+   "title": "AI -Powered Virtual Cells and Digital Twins: Decoding Tumour Cell Dynamics and Malignant Differentiation",
+   "year": 2026,
+   "venue": "Cell Proliferation",
+   "type": "survey",
+   "tags": [
+    "virtual-cell"
+   ],
+   "key": "Review separating virtual cells from tumour digital twins in oncology and mapping their capabilities, maturity and integration.",
+   "links": {
+    "paper": "https://doi.org/10.1111/cpr.70302"
+   },
+   "citation": "Chai, Yinying, Jingyi Chen, Jiyue Qiao, Wei Zhou, Jingheng Wu, Yiran Fei, Huizhe Ding et al. \"AI -Powered Virtual Cells and Digital Twins: Decoding Tumour Cell Dynamics and Malignant Differentiation.\" Cell Proliferation (2026).",
+   "reviewed": false,
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.1111/cpr.70302"
+   ],
+   "review_basis": "abstract",
+   "status": "published"
+  },
+  {
    "id": "ambimodbench",
    "kind": "resource",
    "title": "AmbiModBench: Benchmarking Gene Perturbation Prediction Beyond Shared Responses",
@@ -14700,6 +15464,36 @@
    "added": "2026-10-22",
    "sources": [
     "https://doi.org/10.21203/rs.3.rs-10434123/v1"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
+   "id": "annotation-vs-differentiation-order-scfm",
+   "kind": "resource",
+   "title": "Annotation accuracy and differentiation order dissociate in fine-tuned single-cell foundation models",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "type": "benchmark",
+   "tags": [
+    "foundation-model",
+    "perturbation"
+   ],
+   "key": "Measures annotation accuracy and preservation of differentiation order on the same corneal epithelium cells before and after fine-tuning three foundation models.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.12.07.772107"
+   },
+   "evaluates": [
+    "geneformer",
+    "scgpt",
+    "cellplm"
+   ],
+   "findings": "The two can move in opposite directions: fine-tuned Geneformer annotates better but loses the differentiation order.",
+   "citation": "Xu, Kunhui, Chenchen Wang, Fenfen Li, Xiaoyu Chen, Xinyu Wang, Yi Zhang, Tiancheng Pu et al. \"Annotation accuracy and differentiation order dissociate in fine-tuned single-cell foundation models.\" bioRxiv (2026).",
+   "reviewed": false,
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.12.07.772107"
    ],
    "review_basis": "abstract",
    "status": "preprint"
@@ -14919,6 +15713,34 @@
    "review_basis": "abstract",
    "status": "preprint",
    "github": "ml-jku/batchbench-baselines"
+  },
+  {
+   "id": "cellgemma-forensic-audit",
+   "kind": "resource",
+   "title": "Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "type": "benchmark",
+   "tags": [
+    "foundation-model",
+    "perturbation",
+    "virtual-cell"
+   ],
+   "key": "Audit of CellGemma's published results, checkpoints, knowledge graph and clinical applications for benchmark shortcuts, literature bias and clinical confounding.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.12.06.771718"
+   },
+   "evaluates": [
+    "cellgemma"
+   ],
+   "citation": "Rocha-Gomes, João. \"Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models.\" bioRxiv (2026).",
+   "reviewed": false,
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.12.06.771718"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
   },
   {
    "id": "kg-priors-vs-scfms-perturb-seq",
@@ -15551,6 +16373,40 @@
    "status": "published"
   },
   {
+   "id": "cross-species-aging-scfm",
+   "kind": "resource",
+   "title": "Cross-species single-cell foundation models identify ribosomal signatures of aging conserved between invertebrates and mammals",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "type": "interpretability",
+   "tags": [
+    "interpretability",
+    "foundation-model",
+    "scrna-seq",
+    "cross-species"
+   ],
+   "key": "Fine-tunes scGPT and Geneformer as cell-level age classifiers across fly, worm, mouse and human, then attributes predictions to genes with SHAP.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.07.24.740647"
+   },
+   "evaluates": [
+    "scgpt",
+    "geneformer"
+   ],
+   "findings": "Both models rank ribosomal protein genes highest, and hiding them hurts accuracy more than hiding random genes.",
+   "interp_method": [
+    "attribution"
+   ],
+   "citation": "Amin, Mohammad Aman Ullah Al, Khoi Le, and Hong Qin. \"Cross-species single-cell foundation models identify ribosomal signatures of aging conserved between invertebrates and mammals.\" bioRxiv (2026).",
+   "reviewed": false,
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.07.24.740647"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
    "id": "cellular-stress-programs-scfm-sae",
    "kind": "resource",
    "title": "Decoding Conserved and Tissue-Specific Cellular Stress Programs from Single-Cell Foundation Models Using Sparse Autoencoders",
@@ -15762,6 +16618,42 @@
    "added": "2026-10-22",
    "sources": [
     "https://www.biorxiv.org/content/10.64898/2026.06.22.733850v2"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
+   "id": "scfm-value-embedding-dimensions",
+   "kind": "resource",
+   "title": "Do single-cell foundation models need 512 dimensions for one number?",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "type": "interpretability",
+   "tags": [
+    "interpretability",
+    "foundation-model",
+    "scrna-seq"
+   ],
+   "key": "Asks how many dimensions expression values need in single-cell transformers and what the network computes from them, in a controlled model and in scGPT.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.11.24.768376"
+   },
+   "evaluates": [
+    "scgpt"
+   ],
+   "findings": "A four-dimensional value track keeps nearly all of the gain; common interpretability readouts can reflect sequencing depth or gene frequency rather than biology.",
+   "interp_method": [
+    "attribution",
+    "attention-analysis",
+    "probing",
+    "sparse-autoencoder"
+   ],
+   "citation": "Zhang, Lecheng, Yuhao Yang, and Stan Z. Li. \"Do single-cell foundation models need 512 dimensions for one number?.\" bioRxiv (2026).",
+   "reviewed": false,
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.11.24.768376",
+    "https://arxiv.org/abs/2611.40040"
    ],
    "review_basis": "abstract",
    "status": "preprint"
@@ -16029,6 +16921,32 @@
    "status": "preprint"
   },
   {
+   "id": "explicit-mechanistic-operators-virtual-cells",
+   "kind": "resource",
+   "title": "Explicit Mechanistic Operators in Predictive Virtual Cells: Evidence, Failure Modes, and a Minimum Falsification Framework for Single-Cell Perturbation Prediction",
+   "year": 2026,
+   "venue": "Cells",
+   "type": "perspective",
+   "tags": [
+    "virtual-cell",
+    "perturbation",
+    "scrna-seq"
+   ],
+   "key": "Perspective asking whether building known biochemical rules into a virtual cell improves out-of-distribution perturbation prediction over matched controls, with a proposed falsification protocol.",
+   "links": {
+    "paper": "https://doi.org/10.3390/cells15181711"
+   },
+   "findings": "No study so far isolates the value of a biologically specified operator against capacity-matched and rewired controls under one locked evaluation.",
+   "citation": "Stańczak, Mikołaj, and Sarfaraz K. Niazi. \"Explicit Mechanistic Operators in Predictive Virtual Cells: Evidence, Failure Modes, and a Minimum Falsification Framework for Single-Cell Perturbation Prediction.\" Cells 15, no. 18 (2026): 1711.",
+   "reviewed": false,
+   "added": "2026-11-27",
+   "sources": [
+    "https://doi.org/10.3390/cells15181711"
+   ],
+   "review_basis": "abstract",
+   "status": "published"
+  },
+  {
    "id": "fifteen-challenges-generative-ai-cell-biology",
    "kind": "resource",
    "title": "Fifteen challenges for generative AI applications to cell biology",
@@ -16155,6 +17073,31 @@
    "status": "published"
   },
   {
+   "id": "llms-vs-sclms-cell-type-annotation",
+   "kind": "resource",
+   "title": "General-purpose LLMs outperform single-cell language models at cell type annotation when expected types are known",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "type": "benchmark",
+   "tags": [
+    "foundation-model",
+    "llm"
+   ],
+   "key": "Compares general-purpose LLMs, single-cell language models and marker/reference baselines for zero-shot annotation, scored against the Cell Ontology, with and without a list of expected types.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.11.27.769702"
+   },
+   "findings": "With the expected-type list, general LLMs are most accurate; without it, no method consistently beats the baselines.",
+   "citation": "Brunn, Niklas, Adrian Fritz, Jonatan Menger, Anup Kumar, Sonia Maria Krißmer, Pavankumar Videm, Ryan Köksal et al. \"General-purpose LLMs outperform single-cell language models at cell type annotation when expected types are known.\" bioRxiv (2026).",
+   "reviewed": false,
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.11.27.769702"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
    "id": "el-perturb",
    "kind": "resource",
    "title": "Genetic Perturbation Prediction Models Fail Out-of-Distribution: A Rigorous Benchmark and Systematic Evaluation",
@@ -16175,6 +17118,66 @@
    "added": "2026-10-22",
    "sources": [
     "https://doi.org/10.64898/2026.10.16.759604"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
+   "id": "gneval",
+   "kind": "resource",
+   "title": "GNEval: A Context-Specific Benchmark for Gene Network Inference with Single-Cell Foundation Models",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "type": "benchmark",
+   "tags": [
+    "foundation-model",
+    "gene-regulation"
+   ],
+   "key": "Benchmarks 21 gene representations and association scores from 11 pretrained models for gene-network inference against functional and Perturb-seq evidence.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.11.25.769274",
+    "code": "https://github.com/tianxinghu/GNEval-benchmark"
+   },
+   "findings": "Static gene embeddings recover functional relations better; context-dependent associations recover perturbation effects better; a domain-specific method is the most balanced.",
+   "citation": "Hu, Tianxing, Weiwei Wu, Zhaohui S. Qin, and Chang Su. \"GNEval: A Context-Specific Benchmark for Gene Network Inference with Single-Cell Foundation Models.\" bioRxiv (2026).",
+   "reviewed": false,
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.11.25.769274"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint",
+   "github": "tianxinghu/GNEval-benchmark"
+  },
+  {
+   "id": "sae-ground-truth-evaluation-bio-embeddings",
+   "kind": "resource",
+   "title": "Ground-truth evaluation of sparse autoencoder features on spatial, single-cell and language-model embeddings",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "type": "interpretability",
+   "tags": [
+    "interpretability",
+    "foundation-model",
+    "scrna-seq",
+    "spatial"
+   ],
+   "key": "Tests whether SAE features that reproduce across seeds are also meaningful, using embeddings with known concepts (cell lineages in spatial and Geneformer embeddings, planted states in synthetic data, token classes in a small language model).",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.10.27.762296"
+   },
+   "evaluates": [
+    "geneformer"
+   ],
+   "findings": "Rotations such as varimax are reproducible but miss most concepts; single SAE fits cover concepts but rarely reproduce; a consensus over several SAE fits gets both, at some cost.",
+   "interp_method": [
+    "sparse-autoencoder"
+   ],
+   "citation": "Shahsavand, Amirhossein, Shayan Forghani, Saba Akbarzadeh, and Fatemeh Mahdavi Sabet. \"Ground-truth evaluation of sparse autoencoder features on spatial, single-cell and language-model embeddings.\" bioRxiv (2026).",
+   "reviewed": false,
+   "added": "2026-11-27",
+   "sources": [
+    "https://doi.org/10.64898/2026.10.27.762296"
    ],
    "review_basis": "abstract",
    "status": "preprint"
@@ -16214,6 +17217,36 @@
    "status": "preprint"
   },
   {
+   "id": "heimdall",
+   "kind": "resource",
+   "aliases": [
+    "HEIMDALL: Disentangling tokenizer design for robust transfer in single-cell foundation models"
+   ],
+   "title": "Heimdall: Disentangling tokenizer design in single-cell foundation models",
+   "year": 2026,
+   "venue": "Cell Genomics",
+   "type": "benchmark",
+   "tags": [
+    "scrna-seq",
+    "foundation-model"
+   ],
+   "key": "Modular tokenization framework for scFMs.",
+   "links": {
+    "paper": "https://doi.org/10.1016/j.xgen.2026.101458",
+    "preprint": "https://doi.org/10.1101/2025.11.09.687403"
+   },
+   "findings": "Tokenizer choice barely matters in-distribution but becomes critical under shift.",
+   "citation": "Haber, Ellie, Shahul Alam, Nicholas Ho, Renming Liu, Evan Trop, Shaoheng Liang, Muyu Yang et al. \"Heimdall: Disentangling tokenizer design in single-cell foundation models.\" Cell Genomics (2026): 101458.",
+   "reviewed": false,
+   "added": "2026-06-02",
+   "sources": [
+    "https://doi.org/10.1016/j.xgen.2026.101458",
+    "https://www.biorxiv.org/content/10.1101/2025.11.09.687403v2"
+   ],
+   "review_basis": "abstract",
+   "status": "published"
+  },
+  {
    "id": "cell-painting-3d-spheroids",
    "kind": "resource",
    "title": "High-content morphological profiling by Cell Painting in 3D spheroids",
@@ -16241,40 +17274,6 @@
    "review_basis": "abstract",
    "status": "published",
    "github": "pharmbio/colopaint3D"
-  },
-  {
-   "id": "scgenelens-how-models-understand-cells",
-   "kind": "resource",
-   "title": "How different AI models understand cells differently",
-   "year": 2026,
-   "venue": "bioRxiv",
-   "type": "interpretability",
-   "tags": [
-    "interpretability",
-    "foundation-model",
-    "scrna-seq"
-   ],
-   "key": "scGeneLens: sparsifies attention, propagates it across layers and applies integrated gradients to see which gene relations scFoundation and scGPT rely on.",
-   "links": {
-    "preprint": "https://doi.org/10.64898/2026.01.29.702682"
-   },
-   "evaluates": [
-    "scfoundation",
-    "scgpt"
-   ],
-   "findings": "scFoundation leans on cell-type marker relations (sharper cell-type separation), while scGPT leans on shared pathway genes (better transfer across conditions).",
-   "interp_method": [
-    "attention-analysis",
-    "attribution"
-   ],
-   "citation": "Zhao, Yubo, Duozhi Sun, Minsheng Hao, Yifan Xiong, Chen Li, Tieliang Gong, Lei Wei et al. \"How different AI models understand cells differently.\" bioRxiv (2026).",
-   "reviewed": false,
-   "added": "2026-10-22",
-   "sources": [
-    "https://doi.org/10.64898/2026.01.29.702682"
-   ],
-   "review_basis": "abstract",
-   "status": "preprint"
   },
   {
    "id": "probing-limits-of-representation-readout-review",
@@ -16356,6 +17355,81 @@
    "review_basis": "abstract",
    "status": "published",
    "github": "LiuLab-Bioelectronics-Harvard/Graphene_seq"
+  },
+  {
+   "id": "inflammation-aging-signals-scfm",
+   "kind": "resource",
+   "title": "Inflammation-linked aging signals in frozen single-cell foundation models: donor-aware detection and robustness testing",
+   "year": 2026,
+   "venue": "Biogerontology",
+   "type": "interpretability",
+   "tags": [
+    "interpretability",
+    "foundation-model",
+    "scrna-seq"
+   ],
+   "key": "A nine-step test of whether frozen scGPT and Geneformer encode donor age in PBMCs: probes, age axes, sparse features, cross-model agreement, feature interventions and composition-matched resampling.",
+   "links": {
+    "paper": "https://doi.org/10.1007/s10522-026-10471-8",
+    "preprint": "https://doi.org/10.21203/rs.3.rs-9289672/v1"
+   },
+   "evaluates": [
+    "scgpt",
+    "geneformer"
+   ],
+   "findings": "Age is readable from the embeddings, but a 50-component PCA of expression matches or beats the best foundation-model probe in all five cohorts.",
+   "interp_method": [
+    "probing",
+    "sparse-autoencoder"
+   ],
+   "citation": "Kendiukhov, Ihor. \"Inflammation-linked aging signals in frozen single-cell foundation models: donor-aware detection and robustness testing.\" Biogerontology 27, no. 4 (2026): 132.",
+   "reviewed": false,
+   "added": "2026-11-27",
+   "sources": [
+    "https://doi.org/10.1007/s10522-026-10471-8",
+    "https://doi.org/10.21203/rs.3.rs-9289672/v1"
+   ],
+   "review_basis": "abstract",
+   "status": "published"
+  },
+  {
+   "id": "scgenelens-how-models-understand-cells",
+   "kind": "resource",
+   "aliases": [
+    "How different AI models understand cells differently"
+   ],
+   "title": "Interpretable attention probing reveals model-specific perceptions of cell states in single-cell foundation models",
+   "year": 2026,
+   "venue": "Patterns",
+   "type": "interpretability",
+   "tags": [
+    "interpretability",
+    "foundation-model",
+    "scrna-seq"
+   ],
+   "key": "scGeneLens: sparsifies attention, propagates it across layers and applies integrated gradients to see which gene relations scFoundation and scGPT rely on.",
+   "links": {
+    "paper": "https://doi.org/10.1016/j.patter.2026.101716",
+    "preprint": "https://doi.org/10.64898/2026.01.29.702682"
+   },
+   "evaluates": [
+    "scfoundation",
+    "scgpt"
+   ],
+   "findings": "scFoundation leans on cell-type marker relations (sharper cell-type separation), while scGPT leans on shared pathway genes (better transfer across conditions).",
+   "interp_method": [
+    "attention-analysis",
+    "attribution"
+   ],
+   "citation": "Zhao, Yubo, Duozhi Sun, Minsheng Hao, Yifan Xiong, Chen Li, Tieliang Gong, Lei Wei, and Xuegong Zhang. \"Interpretable attention probing reveals model-specific perceptions of cell states in single-cell foundation models.\" Patterns (2026): 101716.",
+   "reviewed": false,
+   "added": "2026-10-22",
+   "sources": [
+    "https://doi.org/10.1016/j.patter.2026.101716",
+    "https://doi.org/10.64898/2026.01.29.702682"
+   ],
+   "review_basis": "abstract",
+   "status": "published"
   },
   {
    "id": "interpretation-extrapolation-and-perturbation-of-single",
@@ -16487,6 +17561,59 @@
    "status": "published"
   },
   {
+   "id": "measured-responses-vs-stack-msc",
+   "kind": "resource",
+   "title": "Measured responses outperform an in-context single-cell foundation model in primary human cells",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "type": "benchmark",
+   "tags": [
+    "foundation-model",
+    "perturbation",
+    "virtual-cell"
+   ],
+   "key": "Leakage-controlled, laboratory-grouped benchmark of mesenchymal stromal cell cytokine responses for virtual-cell models in primary human cells.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.12.04.771302"
+   },
+   "evaluates": [
+    "stack"
+   ],
+   "findings": "Stack was less accurate than simply transferring the measured response it was prompted with.",
+   "citation": "Zhang, Zhen, Ning Chen, Sisi Deng, Chunqi Xu, Xi Wu, Meirong Qin, and Ping Wang. \"Measured responses outperform an in-context single-cell foundation model in primary human cells.\" bioRxiv (2026).",
+   "reviewed": false,
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.12.04.771302"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
+   "id": "rna-velocity-mechanism-review",
+   "kind": "resource",
+   "title": "Mechanism-grounded RNA velocity: from kinetic models to deep learning and foundation models",
+   "year": 2026,
+   "venue": "Nature Methods",
+   "type": "survey",
+   "tags": [
+    "scrna-seq",
+    "foundation-model"
+   ],
+   "key": "Review of RNA velocity from kinetic models through deep learning to foundation models, grounded in transcriptional mechanism.",
+   "links": {
+    "paper": "https://doi.org/10.1038/s41592-026-03387-1"
+   },
+   "citation": "Li, Yawei, Xin Wu, and Yuan Luo. \"Mechanism-grounded RNA velocity: from kinetic models to deep learning and foundation models.\" Nature Methods (2026).",
+   "reviewed": false,
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.1038/s41592-026-03387-1"
+   ],
+   "review_basis": "metadata",
+   "status": "published"
+  },
+  {
    "id": "mechanisms-matter",
    "kind": "resource",
    "title": "Mechanisms Matter: Transportability of Cellular Perturbation Effects",
@@ -16546,6 +17673,35 @@
    "status": "preprint"
   },
   {
+   "id": "cellgemma-ood-audit",
+   "kind": "resource",
+   "title": "Mechanistic out-of-distribution audit of static-prior anchoring and post-hoc calibration in CellGemma",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "type": "benchmark",
+   "tags": [
+    "foundation-model",
+    "perturbation"
+   ],
+   "key": "Pre-registered out-of-distribution audit of CellGemma and its expression decoders across five human cohorts, with post-hoc calibration.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.12.06.771668"
+   },
+   "evaluates": [
+    "cellgemma",
+    "geneformer"
+   ],
+   "findings": "CellGemma trailed a population mean-shift baseline and a gene-mapped Geneformer out of distribution.",
+   "citation": "Pham, The Lam, Dinh Ky Nguyen, Phuc Duy Dang Dinh, Linh Chi Nguyen Dang, and Cam Phuong Pham. \"Mechanistic out-of-distribution audit of static-prior anchoring and post-hoc calibration in CellGemma.\" bioRxiv (2026).",
+   "reviewed": false,
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.12.06.771668"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
    "id": "minimal-life-by-computer",
    "kind": "resource",
    "title": "Minimal life by computer",
@@ -16566,6 +17722,31 @@
    ],
    "review_basis": "metadata",
    "status": "published"
+  },
+  {
+   "id": "virtual-cell-challenge-2026-metrics",
+   "kind": "resource",
+   "title": "Model evaluation metrics of Virtual Cell Challenge 2026",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "type": "benchmark",
+   "tags": [
+    "foundation-model",
+    "virtual-cell",
+    "perturbation"
+   ],
+   "key": "The six evaluation metrics of the Virtual Cell Challenge 2026, designed to reflect biology, be calibrated on a repeat experiment and resist shortcut solutions.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.11.17.767214"
+   },
+   "citation": "Dobin, Alexander, Abhinav Adduri, Jeremy Sullivan, Jonathan Lyda, Reshma Mehta, Dara E. Leto, Paul Datlinger et al. \"Model evaluation metrics of Virtual Cell Challenge 2026.\" bioRxiv (2026).",
+   "reviewed": false,
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.11.17.767214"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
   },
   {
    "id": "morphohelm",
@@ -16872,6 +18053,33 @@
    "status": "preprint"
   },
   {
+   "id": "perturbnmf",
+   "kind": "resource",
+   "title": "PerturbNMF: Scalable inference, analysis, and annotation of gene programs from Perturb-seq experiments",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "type": "tool",
+   "tags": [
+    "perturbation",
+    "scrna-seq",
+    "gene-regulation"
+   ],
+   "key": "GPU consensus-NMF workflow to infer, evaluate and annotate gene programs and their regulators from Perturb-seq data.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.12.09.772704",
+    "code": "https://github.com/EngreitzLab/PerturbNMF"
+   },
+   "citation": "Mo, Yanyan Alexandra, Olga Pushkarev, Xiaochen Fan, Tri C. Nguyen, Revant Gupta, Tony Zeng, Philine Guckelberger et al. \"PerturbNMF: Scalable inference, analysis, and annotation of gene programs from Perturb-seq experiments.\" bioRxiv (2026).",
+   "reviewed": false,
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.12.09.772704"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint",
+   "github": "EngreitzLab/PerturbNMF"
+  },
+  {
    "id": "pharos",
    "kind": "resource",
    "aliases": [
@@ -17009,6 +18217,38 @@
    "status": "preprint"
   },
   {
+   "id": "scgpt-embeddings-genomic-neighborhood",
+   "kind": "resource",
+   "title": "Reading Mechanism off Biological Foundation Models: An Empirical Analysis of Genomic Neighborhood Structure in scGPT Gene Embeddings",
+   "year": 2026,
+   "venue": "Research Square",
+   "type": "interpretability",
+   "tags": [
+    "interpretability",
+    "foundation-model",
+    "scrna-seq"
+   ],
+   "key": "Checks whether scGPT's static gene embeddings place genomic neighbours (within 1 Mb) closer together, a property the model is never given.",
+   "links": {
+    "preprint": "https://doi.org/10.21203/rs.3.rs-10462221/v1"
+   },
+   "evaluates": [
+    "scgpt"
+   ],
+   "findings": "A small, reproducible association concentrated below 100 kb (macro-AUROC 0.59; permuted labels give 0.50).",
+   "interp_method": [
+    "geometry"
+   ],
+   "citation": "Chen, Liu. \"Reading Mechanism off Biological Foundation Models: An Empirical Analysis of Genomic Neighborhood Structure in scGPT Gene Embeddings.\" Research Square (2026).",
+   "reviewed": false,
+   "added": "2026-11-27",
+   "sources": [
+    "https://doi.org/10.21203/rs.3.rs-10462221/v1"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
    "id": "reference-cell-design-perturbation-evaluation",
    "kind": "resource",
    "title": "Reference-cell design shapes model evaluation in single-cell perturbation prediction",
@@ -17096,6 +18336,41 @@
    "status": "preprint"
   },
   {
+   "id": "residual-stream-geometry-grn-scfm",
+   "kind": "resource",
+   "title": "Residual-stream geometry of single-cell foundation models carries incremental gene-regulatory signal across tissues",
+   "year": 2026,
+   "venue": "BMC Bioinformatics",
+   "type": "interpretability",
+   "tags": [
+    "interpretability",
+    "foundation-model",
+    "scrna-seq",
+    "gene-regulation"
+   ],
+   "key": "Asks whether distances between gene vectors in the scGPT and Geneformer residual streams predict TRRUST TF-target edges beyond expression confounds, across four Tabula Sapiens tissues.",
+   "links": {
+    "paper": "https://doi.org/10.1186/s12859-026-06538-5"
+   },
+   "evaluates": [
+    "scgpt",
+    "geneformer"
+   ],
+   "findings": "Geometry adds a small, null-controlled gain (AUROC 0.60-0.69 with it) that holds under TF-out and target-out splits but not when both are held out.",
+   "interp_method": [
+    "geometry",
+    "probing"
+   ],
+   "citation": "Kendiukhov, Ihor. \"Residual-stream geometry of single-cell foundation models carries incremental gene-regulatory signal across tissues.\" BMC Bioinformatics 27 (2026): 162.",
+   "reviewed": false,
+   "added": "2026-11-27",
+   "sources": [
+    "https://doi.org/10.1186/s12859-026-06538-5"
+   ],
+   "review_basis": "abstract",
+   "status": "published"
+  },
+  {
    "id": "class-imbalance-scfms",
    "kind": "resource",
    "title": "Rethinking Class Imbalance for Single-Cell Foundation Models: A Systematic Benchmark Across Architectures and Long-Tail Loss Functions",
@@ -17170,6 +18445,63 @@
    "added": "2026-10-22",
    "sources": [
     "https://doi.org/10.64898/2026.08.22.746357"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
+   "id": "scgpt-checkpoints-organ-adaptation",
+   "kind": "resource",
+   "title": "Rotation, rescaling, or replacement? Decomposing organ adaptation in single-cell transformer representations",
+   "year": 2026,
+   "venue": "Research Square",
+   "type": "interpretability",
+   "tags": [
+    "interpretability",
+    "foundation-model",
+    "scrna-seq"
+   ],
+   "key": "Uses scGPT's whole-human, brain and kidney checkpoints, which share one random initialisation, to separate what pretraining writes into gene embeddings from initialisation noise.",
+   "links": {
+    "preprint": "https://doi.org/10.21203/rs.3.rs-10595347/v1"
+   },
+   "evaluates": [
+    "scgpt"
+   ],
+   "findings": "About 80% of initialisation variance remains in every gene-embedding matrix, and organ adaptation is not a rotation or rescaling of shared axes.",
+   "interp_method": [
+    "geometry"
+   ],
+   "citation": "Chen, Liu. \"Rotation, rescaling, or replacement? Decomposing organ adaptation in single-cell transformer representations.\" Research Square (2026).",
+   "reviewed": false,
+   "added": "2026-11-27",
+   "sources": [
+    "https://doi.org/10.21203/rs.3.rs-10595347/v1"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
+   "id": "scape-perturb-seq-harmonization",
+   "kind": "resource",
+   "title": "Sampling-Calibrated Adjustment of Perturbation Effects harmonizes Perturb-Seq datasets and improves Virtual Cell models",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "type": "tool",
+   "tags": [
+    "perturbation",
+    "virtual-cell"
+   ],
+   "key": "SCAPE corrects the inflation of perturbation effect sizes caused by low cell counts per perturbation, harmonising seven CRISPRi Perturb-seq datasets for virtual-cell training.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.11.30.769898"
+   },
+   "findings": "Correcting the sampling effect improved cross-study agreement and virtual-cell prediction.",
+   "citation": "Csendes, Gerold, Bence Czakó, Zsolt Gyüre, László Mérő, Gema Sanz, Milán Sztilkovics, Kristóf Z. Szalay et al. \"Sampling-Calibrated Adjustment of Perturbation Effects harmonizes Perturb-Seq datasets and improves Virtual Cell models.\" bioRxiv (2026).",
+   "reviewed": false,
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.11.30.769898"
    ],
    "review_basis": "abstract",
    "status": "preprint"
@@ -18110,6 +19442,32 @@
    "status": "published"
   },
   {
+   "id": "uniperturb",
+   "kind": "resource",
+   "title": "UniPerturb: a unified end-to-end pipeline for reproducible analysis of consortium-scale single-cell CRISPR screen datasets",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "type": "tool",
+   "tags": [
+    "perturbation",
+    "scrna-seq"
+   ],
+   "key": "IGVF Nextflow pipeline taking single-cell CRISPR screens from reads to perturbation effects with shared metadata and MuData output.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.12.08.772420",
+    "code": "https://github.com/pinellolab/CRISPR_Pipeline"
+   },
+   "citation": "Silva, Lucas Ferreira da, Logan Blaine, Alejandro Barrera, Olga Pushkarev, Mpathi Nzima, Evelin Jiang, Ian Whaling et al. \"UniPerturb: a unified end-to-end pipeline for reproducible analysis of consortium-scale single-cell CRISPR screen datasets.\" bioRxiv (2026).",
+   "reviewed": false,
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.12.08.772420"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint",
+   "github": "pinellolab/CRISPR_Pipeline"
+  },
+  {
    "id": "vcbench",
    "kind": "resource",
    "aliases": [
@@ -18306,6 +19664,31 @@
    "status": "preprint"
   },
   {
+   "id": "cell-state-language",
+   "kind": "resource",
+   "title": "What is a cell state? A Schrödinger-inspired cell state language for foundation models of life",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "type": "perspective",
+   "tags": [
+    "virtual-cell",
+    "perturbation",
+    "foundation-model"
+   ],
+   "key": "Proposes describing cells by sparse regulatory-program activities (a cell state language) and tests three of its eight predictions on K562 Perturb-seq data.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.12.02.770721"
+   },
+   "citation": "Liu, Liang and Jie Yan. \"What is a cell state? A Schrödinger-inspired cell state language for foundation models of life.\" bioRxiv (2026).",
+   "reviewed": false,
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.12.02.770721"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
    "id": "what-makes-a-representation-good-for",
    "kind": "resource",
    "title": "What Makes a Representation Good for Single-Cell Perturbation Prediction?",
@@ -18436,6 +19819,68 @@
    "added": "2026-10-22",
    "sources": [
     "https://arxiv.org/abs/2605.04930"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
+   "id": "gene-embedding-spectrum-confound-audit",
+   "kind": "resource",
+   "title": "Where in the spectrum does biology live? A confound audit and a compaction law for gene embeddings of single-cell foundation models",
+   "year": 2026,
+   "venue": "Research Square",
+   "type": "interpretability",
+   "tags": [
+    "interpretability",
+    "foundation-model",
+    "scrna-seq"
+   ],
+   "key": "Audits the gene-embedding tables of seven single-cell transformers and ESM2 for an expression-abundance confound, analogous to token frequency in language models.",
+   "links": {
+    "preprint": "https://doi.org/10.21203/rs.3.rs-10598944/v1"
+   },
+   "findings": "The leading axis of most count-trained models mainly encodes gene abundance; removing it improves retrieval of curated relations, and abundance-matched negatives remove about a third of the apparent margin.",
+   "interp_method": [
+    "geometry"
+   ],
+   "citation": "Chen, Liu. \"Where in the spectrum does biology live? A confound audit and a compaction law for gene embeddings of single-cell foundation models.\" Research Square (2026).",
+   "reviewed": false,
+   "added": "2026-11-27",
+   "sources": [
+    "https://doi.org/10.21203/rs.3.rs-10598944/v1"
+   ],
+   "review_basis": "abstract",
+   "status": "preprint"
+  },
+  {
+   "id": "where-scfms-help-public-benchmark",
+   "kind": "resource",
+   "title": "Where single-cell foundation models help: a public-data benchmark of annotation, in silico perturbation and gene regulatory inference",
+   "year": 2026,
+   "venue": "bioRxiv",
+   "type": "benchmark",
+   "tags": [
+    "foundation-model",
+    "perturbation"
+   ],
+   "key": "Pre-registered benchmark of ten foundation models against task-matched baselines on annotation, in-silico perturbation and GRN inference across public Perturb-seq, organoid, cortex and tumour data.",
+   "links": {
+    "preprint": "https://doi.org/10.64898/2026.11.03.763968"
+   },
+   "evaluates": [
+    "scgpt",
+    "geneformer",
+    "geneformer-v2",
+    "nicheformer",
+    "scfoundation",
+    "cellgemma"
+   ],
+   "findings": "Foundation models helped most for cross-species label transfer; within a species their embeddings rarely beat simple baselines.",
+   "citation": "Cupaioli, Francesca and Ivan Merelli. \"Where single-cell foundation models help: a public-data benchmark of annotation, in silico perturbation and gene regulatory inference.\" bioRxiv (2026).",
+   "reviewed": false,
+   "added": "2026-12-17",
+   "sources": [
+    "https://doi.org/10.64898/2026.11.03.763968"
    ],
    "review_basis": "abstract",
    "status": "preprint"
@@ -19461,31 +20906,6 @@
    ],
    "review_basis": "metadata",
    "status": "published"
-  },
-  {
-   "id": "heimdall",
-   "kind": "resource",
-   "title": "HEIMDALL: Disentangling tokenizer design for robust transfer in single-cell foundation models",
-   "year": 2025,
-   "venue": "bioRxiv",
-   "type": "benchmark",
-   "tags": [
-    "scrna-seq",
-    "foundation-model"
-   ],
-   "key": "Modular tokenization framework for scFMs.",
-   "links": {
-    "paper": "https://www.biorxiv.org/content/10.1101/2025.11.09.687403v2"
-   },
-   "findings": "Tokenizer choice barely matters in-distribution but becomes critical under shift.",
-   "citation": "Haber, Ellie, Shahul Alam, Nicholas Ho, Renming Liu, Evan Trop, Shaoheng Liang, Muyu Yang et al. \"HEIMDALL: Disentangling tokenizer design for robust transfer in single-cell foundation models.\" bioRxiv (2025).",
-   "reviewed": false,
-   "added": "2026-06-02",
-   "sources": [
-    "https://www.biorxiv.org/content/10.1101/2025.11.09.687403v2"
-   ],
-   "review_basis": "abstract",
-   "status": "preprint"
   },
   {
    "id": "human-interpretable-grammar-encodes-multicellular-systems",
